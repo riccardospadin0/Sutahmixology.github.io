@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appunti Mixology</title>
+<meta name="claude:search" content="Appunti di studio completi del Manuale del Professional Bartender: attrezzatura, cristalleria, versate, tecniche, metodo Global, distillati e psicologia del cliente. Schemi illustrati, riquadri riassuntivi e quiz di ripasso.">
+<style>
+:root{
+  --bg:#faf7f2; --card:#ffffff; --ink:#1f1d1a; --muted:#6b655c; --line:#e6dfd3;
+  --accent:#d9822b; --accent-soft:#fbeedf; --glass:#e9f3f7; --liquid:#f6c27a;
+  --copper:#d98b5a; --ok:#2f7d4f; --warn:#b3261e; --warn-soft:#fbe9e7;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#161513; --card:#201f1c; --ink:#f1ece4; --muted:#a8a095; --line:#36332e;
+    --accent:#f0a050; --accent-soft:#3a2a18; --glass:#24343b; --liquid:#9a6a2c;
+    --copper:#b56a3c; --ok:#6cc58f; --warn:#f2867c; --warn-soft:#3b1f1c;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#161513; --card:#201f1c; --ink:#f1ece4; --muted:#a8a095; --line:#36332e;
+  --accent:#f0a050; --accent-soft:#3a2a18; --glass:#24343b; --liquid:#9a6a2c;
+  --copper:#b56a3c; --ok:#6cc58f; --warn:#f2867c; --warn-soft:#3b1f1c;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:24px 16px 80px}
+header.top{border-bottom:2px solid var(--accent);padding-bottom:14px;margin-bottom:20px}
+header.top h1{margin:0;font-size:28px;letter-spacing:.5px}
+header.top p{margin:4px 0 0;color:var(--muted)}
+.progress{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.progress span{font-size:13px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.progress span.done{background:var(--accent);color:#fff;border-color:var(--accent)}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:16px;display:flex;gap:14px;overflow-x:auto;white-space:nowrap}
+nav.toc a{color:var(--muted);text-decoration:none;font-size:14px}
+nav.toc a:hover{color:var(--accent)}
+h2.chap{font-size:24px;margin:36px 0 4px}
+h2.chap small{display:block;font-size:13px;color:var(--muted);font-weight:500;letter-spacing:1px;text-transform:uppercase}
+h3{font-size:19px;margin:30px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h4{margin:18px 0 8px;font-size:16px}
+.key{background:var(--accent-soft);border-radius:12px;padding:14px 18px;margin:14px 0}
+.key b{color:var(--accent)}
+.rule{font-size:18px;text-align:center;font-weight:600;margin:16px 0;padding:12px;border:2px dashed var(--accent);border-radius:12px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.card h5{margin:6px 0 4px;font-size:15px}
+.card p{margin:0;font-size:14px;color:var(--muted)}
+.card .cap{display:inline-block;margin-top:6px;font-size:12px;font-weight:600;background:var(--accent-soft);color:var(--accent);padding:2px 8px;border-radius:99px}
+.card .tec{font-size:12px;margin-top:6px;color:var(--muted)}
+.card svg{display:block;margin:0 auto;height:110px;width:auto}
+.fam{font-size:14px;color:var(--muted);margin:-4px 0 10px}
+.ill .g{fill:var(--glass);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.ill .l{stroke:none}
+.ill .l:not([fill]){fill:var(--liquid)}
+.ill .s{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ill .t{fill:none;stroke:var(--ink);stroke-width:1;opacity:.45}
+.ill .m{fill:#b9c0c6;stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.ill .cu{fill:var(--copper);stroke:var(--ink);stroke-width:2}
+.ill .dk{fill:var(--ink)}
+.figs{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.fig{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:12px 14px}
+.fig h5{margin:0 0 4px;font-size:16px}
+.fig .where{font-size:13px;color:var(--accent);font-weight:600}
+.fig p{font-size:14px;margin:6px 0 0}
+.diagram{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;overflow:hidden}
+.diagram svg{width:100%;height:auto;display:block}
+.diagram text{font-family:inherit;fill:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--accent-soft)}
+.tbl{overflow-x:auto}
+.two{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+@media (max-width:640px){.two{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.box.no{border-color:var(--warn);background:var(--warn-soft)}
+.book{background:var(--card);border:1px dashed var(--accent);border-radius:12px;padding:10px 16px;margin:16px 0}
+.book summary{cursor:pointer;font-weight:700;color:var(--accent)}
+.book ul{margin:8px 0 2px;padding-left:20px}.book li{margin:4px 0;font-size:15px}
+
+.box h4{margin-top:4px}
+.box ul{margin:6px 0;padding-left:20px}
+.quiz details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+.quiz summary{cursor:pointer;font-weight:600}
+.quiz details p{margin:8px 0 0;color:var(--ok)}
+.steps{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:640px){.steps{grid-template-columns:1fr}}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.steps>div>b{display:block;color:var(--accent);font-size:16px}
+.steps span{font-size:14px;color:var(--muted)}
+.count{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+@media (max-width:640px){.count{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.count div{display:flex;flex-direction:column;align-items:center;text-align:center}
+.count b{font-size:14px}
+.count i{display:block;width:70%;height:80px;margin:6px 0;border:2px solid var(--ink);border-top:none;border-radius:0 0 6px 6px;background:linear-gradient(to top,var(--liquid) var(--h),transparent var(--h))}
+.count span{font-size:13px;font-weight:700;color:var(--accent)}
+.count small{font-size:12px;color:var(--muted)}
+.ratio{display:flex;margin-top:10px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:600;text-align:center}
+.ratio span{padding:6px 4px;color:#1f1d1a}
+.ratio span:first-child{background:#e0a24f}
+.ratio span:last-child{background:#cfe8f5}
+table.tech td:first-child{white-space:nowrap}
+@media (max-width:640px){table.tech td:first-child{white-space:normal}}
+.hb{display:grid;grid-template-columns:minmax(120px,38%) 1fr;gap:6px 10px;align-items:center;font-size:14px;margin:8px 0}
+.hb i{display:block;height:18px;border-radius:5px;background:var(--accent);position:relative}
+.hb i::after{content:attr(data-v);position:absolute;left:calc(100% + 6px);top:0;font-style:normal;font-weight:700;font-size:13px;color:var(--ink)}
+.avoid{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.avoid span{border:1px solid #e0a7a0;background:rgba(224,107,93,.08);border-radius:99px;padding:4px 11px;font-size:13.5px}
+.avoid span::before{content:"✕ ";color:#e06b5d;font-weight:700}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 4px}
+.flow span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px}
+.flow span b{color:var(--accent)}
+.flow i{font-style:normal;color:var(--muted)}
+.tl{margin:10px 0 4px}
+.tl .bar{display:flex;border-radius:10px;overflow:hidden;border:1px solid var(--line);font-size:12.5px;font-weight:600;color:#1f1d1a}
+.tl .bar div{padding:8px 6px;text-align:center;min-width:0}
+.tl .scale{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:4px}
+.idc{border-left:4px solid var(--accent)}
+.idc dl{margin:6px 0 0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:14px}
+.idc dt{color:var(--muted)}
+.idc dd{margin:0;font-weight:600}
+.next{margin-top:40px;padding:16px;border-radius:12px;border:1px solid var(--line);color:var(--muted);text-align:center}
+@media print{nav.toc{display:none}.quiz details{break-inside:avoid}.card,.fig{break-inside:avoid}}
+</style>
+<meta name="theme-color" content="#d9822b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+.sitebar{background:#1f1d1a;color:#fff;font:14px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.sitebar .in{max-width:1080px;margin:0 auto;display:flex;gap:4px;align-items:center;padding:8px 12px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.sitebar .in::-webkit-scrollbar{display:none}
+.sitebar a{color:#f1ece4;text-decoration:none;padding:6px 11px;border-radius:99px}
+.sitebar a:hover{background:#36332e}
+.sitebar a.on{background:#d9822b;color:#fff}
+.sitebar a.home{font-weight:800;margin-right:6px}
+@media print{.sitebar{display:none}}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="in"><a class="home" href="index.html">🍸 Mixology Studio</a><a href="appunti.html" class="on">📒 Appunti</a><a href="ricettario.html">📖 Ricettario</a><a href="homemade.html">🏠 Home Made</a><a href="esami.html">🎓 Esami</a></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="btl" class="ill">
+    <rect class="g" x="-18" y="-108" width="36" height="58" rx="7"/>
+    <path class="g" d="M-18 -52 L-6 -36 L6 -36 L18 -52 Z"/>
+    <rect class="g" x="-6" y="-38" width="12" height="20"/>
+    <rect class="dk" x="-7" y="-20" width="14" height="8" rx="2"/>
+    <path d="M0 -12 V0" stroke="#9aa3aa" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</defs></svg>
+<div class="wrap">
+
+<header class="top">
+  <h1>🍸 Appunti Mixology</h1>
+  <p>Preparazione al corso Mixology Academy · inizio 10 gennaio 2027</p>
+  <div class="progress">
+    <span class="done">Introduzione</span>
+    <span class="done">1 · Bar Equipment</span>
+    <span class="done">2 · Cocktails</span>
+    <span class="done">3 · Merceologia</span>
+    <span class="done">4 · Psicologia del cliente</span>
+    <span class="done">📖 Ricettario</span>
+    <span class="done">🏠 Home Made</span>
+  </div>
+  <a class="next" style="display:block;margin-top:12px;text-decoration:none" href="ricettario.html">📖 <b>Apri il Ricettario</b>: 253 ricette con tecnica, storia, gancio per ricordarle e flashcard →</a>
+  <a class="next" style="display:block;margin-top:8px;text-decoration:none" href="homemade.html">🏠 <b>Home Made</b>: sciroppi, cordial, infusioni e tecniche molecolari con le dosi →</a>
+  <a class="next" style="display:block;margin-top:8px;text-decoration:none" href="esami.html">🎓 <b>Preparazione esami</b>: quiz per argomento e simulazioni d'esame →</a>
+</header>
+
+<nav class="toc">
+  <a href="#intro">Figure professionali</a>
+  <a href="#ws">1.1 Workstation</a>
+  <a href="#glass">1.2 Cristalleria</a>
+  <a href="#tools">1.3 Attrezzatura</a>
+  <a href="#hyg">1.4 Igiene</a>
+  <a href="#quiz1">Quiz cap. 1</a>
+  <a href="#pour">2.1 Versate</a>
+  <a href="#oz">2.2 Once</a>
+  <a href="#rules">2.3 Porzioni</a>
+  <a href="#struct">2.4 Struttura</a>
+  <a href="#deco">2.5–2.6 Deco e famiglie</a>
+  <a href="#tech">2.7 Tecniche</a>
+  <a href="#global">2.8 Metodo Global</a>
+  <a href="#quiz2">Quiz cap. 2</a>
+  <a href="#dist">3.1 Distillazione</a>
+  <a href="#ident">Carte d'identità</a>
+  <a href="#vodka">Vodka</a>
+  <a href="#rum">Rum</a>
+  <a href="#gin">Gin</a>
+  <a href="#tequila">Tequila</a>
+  <a href="#whisky">Whisky</a>
+  <a href="#brandy">Brandy e Cognac</a>
+  <a href="#quiz3">Quiz cap. 3</a>
+  <a href="#succ">4.1 Successo</a>
+  <a href="#regole">4.2 Regole</a>
+  <a href="#flair">4.3 Flair</a>
+  <a href="#colloquio">4.4 Colloquio</a>
+  <a href="#quiz4">Quiz cap. 4</a>
+</nav>
+
+<!-- ================= INTRO ================= -->
+<h2 class="chap" id="intro"><small>Manuale del Professional Bartender · pp. 7–9</small>Introduzione: le 4 figure professionali</h2>
+<div class="figs">
+  <div class="fig"><h5>Professional Bartender</h5><div class="where">Discoteche · discopub</div><p>Tecnica di base solida. Il suo punto di forza è la <b>velocità senza perdere qualità</b>.</p></div>
+  <div class="fig"><h5>Mixologist</h5><div class="where">Cocktail bar medio-alto livello</div><p>Conosce <b>centinaia di distillati</b> dal punto di vista tecnico, organolettico e storico.</p></div>
+  <div class="fig"><h5>Bar Chef</h5><div class="where">Locali d'avanguardia</div><p>"Chimico + artista": unisce il vintage alla <b>molecular mixology</b> (sfere, gelatine, arie, spume). Fa preparati home made, invecchiamento e affumicatura.</p></div>
+  <div class="fig"><h5>Global Bartender</h5><div class="where">Hotel extra-lusso</div><p>Ha le competenze di tutte le altre figure <b>più la caffetteria</b> (Coffee Art Specialist).</p></div>
+</div>
+<div class="key">Tutte si basano sul <b>Global Bartending™</b>, il metodo di Mixology Academy, che serve a <b>standardizzare e ottimizzare</b> il lavoro al bar. L'obiettivo è capire il <i>perché</i> di ogni gesto.</div>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li>Il <b>Global Bartending™</b> è il <b>primo sistema scientifico di lavoro al bar</b>, strutturato e registrato da Mixology Academy. Standardizza sia l'<b>organizzazione</b> sia l'<b>esecuzione</b>.</li><li><b>Professional Bartender</b>: lavora dove il <b>flusso di lavoro è altissimo</b> e i drink sono poco complicati.</li><li><b>Mixologist</b>: sa preparare <b>più cocktail contemporaneamente</b> per una clientela esigente.</li><li><b>Bar Chef</b>: il "<b>barman onnipotente</b>". Fa drink fusion e <b>food pairing</b> (abbinamenti col cibo) e rivisita il Vintage con il "<b>Twist on Classic</b>".</li><li><b>Global Bartender</b>: tutte le competenze precedenti, più quella di <b>Coffee Art Specialist</b>.</li><li>Responsabile didattico di Mixology Academy: <b>Francesco Forleo</b>. Sito di approfondimento citato nel libro: <b>www.mixolopedia.com</b>.</li></ul></details>
+<!-- ================= 1.1 ================= -->
+<h2 class="chap"><small>Capitolo 1 · pp. 11–41</small>Bar Equipment</h2>
+
+<h3 id="ws">1.1 Organizzazione del bar: la Workstation</h3>
+<div class="key">L'idea chiave: <b>ordine → velocità → più clienti serviti → più vendite</b>. La workstation mette nel minor spazio possibile tutto quello che serve per fare la maggior parte dei drink.</div>
+
+<div class="diagram">
+<svg viewBox="0 0 640 400" role="img" aria-label="Schema della workstation vista dall'alto">
+  <style>
+    .z{stroke:var(--ink);stroke-width:1.5}
+    .lbl{font-size:14px;font-weight:600}
+    .sub{font-size:11.5px;fill:var(--muted)}
+  </style>
+  <!-- customer side -->
+  <text x="320" y="20" text-anchor="middle" class="sub">⬆ LATO CLIENTE</text>
+  <rect x="20" y="28" width="600" height="40" rx="6" fill="var(--accent-soft)" class="z"/>
+  <text x="320" y="53" text-anchor="middle" class="lbl">BAR TOP: prepari e servi il drink</text>
+  <!-- condiment -->
+  <rect x="120" y="80" width="400" height="40" rx="6" fill="#e8f3df" class="z"/>
+  <text x="320" y="99" text-anchor="middle" class="lbl" style="fill:#1f1d1a">BAR CONDIMENT</text>
+  <text x="320" y="113" text-anchor="middle" style="font-size:11.5px;fill:#4a5a40">frutta e guarnizioni</text>
+  <!-- vani + ice -->
+  <rect x="20" y="132" width="180" height="110" rx="6" fill="var(--card)" class="z"/>
+  <text x="110" y="162" text-anchor="middle" class="lbl">VANO</text>
+  <text x="110" y="182" text-anchor="middle" class="sub">speed bottle · succhi</text>
+  <text x="110" y="198" text-anchor="middle" class="sub">succo limone e lime</text>
+  <text x="110" y="222" text-anchor="middle" class="sub">❄ raffreddato dal ghiaccio</text>
+  <rect x="210" y="132" width="220" height="110" rx="6" fill="#cfe8f5" class="z"/>
+  <g fill="#ffffff" stroke="#8fb8cc">
+    <rect x="232" y="150" width="22" height="18" rx="3"/><rect x="262" y="146" width="22" height="18" rx="3"/><rect x="296" y="152" width="22" height="18" rx="3"/><rect x="330" y="146" width="22" height="18" rx="3"/><rect x="364" y="150" width="22" height="18" rx="3"/><rect x="396" y="146" width="20" height="18" rx="3"/>
+    <rect x="246" y="208" width="22" height="18" rx="3"/><rect x="280" y="212" width="22" height="18" rx="3"/><rect x="340" y="208" width="22" height="18" rx="3"/><rect x="376" y="212" width="22" height="18" rx="3"/>
+  </g>
+  <text x="320" y="190" text-anchor="middle" class="lbl" style="fill:#12384a">VANO GHIACCIO</text>
+  <text x="320" y="205" text-anchor="middle" style="font-size:11.5px;fill:#2e5a6e">al CENTRO (HACCP)</text>
+  <rect x="440" y="132" width="180" height="110" rx="6" fill="var(--card)" class="z"/>
+  <text x="530" y="162" text-anchor="middle" class="lbl">VANO</text>
+  <text x="530" y="182" text-anchor="middle" class="sub">squeezer sciroppi</text>
+  <text x="530" y="198" text-anchor="middle" class="sub">soft drink</text>
+  <text x="530" y="222" text-anchor="middle" class="sub">❄ raffreddato dal ghiaccio</text>
+  <!-- speed rack -->
+  <rect x="20" y="254" width="600" height="46" rx="6" fill="var(--accent)" class="z"/>
+  <g fill="#fff" opacity=".9">
+    <rect x="60" y="262" width="14" height="30" rx="4"/><rect x="100" y="262" width="14" height="30" rx="4"/><rect x="140" y="262" width="14" height="30" rx="4"/>
+    <rect x="486" y="262" width="14" height="30" rx="4"/><rect x="526" y="262" width="14" height="30" rx="4"/><rect x="566" y="262" width="14" height="30" rx="4"/>
+  </g>
+  <text x="320" y="276" text-anchor="middle" class="lbl" style="fill:#fff">SPEED-RACK / SPEED-RAIL</text>
+  <text x="320" y="292" text-anchor="middle" style="font-size:11.5px;fill:#fff">alcolici ad ALTISSIMA frequenza · etichetta visibile</text>
+  <!-- bartender -->
+  <circle cx="320" cy="328" r="14" fill="var(--ink)"/>
+  <text x="345" y="333" class="lbl">TU</text>
+  <!-- bottigliera -->
+  <rect x="20" y="352" width="600" height="38" rx="6" fill="var(--card)" stroke-dasharray="6 4" class="z"/>
+  <text x="320" y="376" text-anchor="middle" class="lbl">BOTTIGLIERA (alle tue spalle): media e bassa frequenza</text>
+</svg>
+</div>
+
+<p class="rule">"Lo usi spesso? Tienilo a portata di mano!"</p>
+
+<h4>Speed-rack: le due disposizioni usate in classe</h4>
+<div class="tbl"><table>
+<tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
+<tr><th>Tipo A</th><td>Tequila</td><td>Triple Sec</td><td>Gin</td><td>Rum Añejo</td><td>Rum Bianco</td><td>Vodka</td></tr>
+<tr><th>Tipo B</th><td>Tequila</td><td>Triple Sec</td><td>Gin</td><td>Rum Bianco</td><td>Vodka</td><td><b>Sweet &amp; Sour</b></td></tr>
+</table></div>
+<p style="font-size:14px;color:var(--muted)">💡 Come ricordarle: le prime tre sono uguali (<b>T-T-G</b>). Il tipo A ha <b>due rum</b>, il tipo B ne ha uno solo e al posto dell'altro mette il <b>Sweet &amp; Sour</b> in fondo. In un locale vero la disposizione si adatta al menù.</p>
+<p style="font-size:14px">Il resto della postazione: <b>area cristalleria</b>, <b>bar top</b>, e <b>blender, ice crusher e mixer</b>, che conviene tenere vicino allo speed-rack.</p>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li>Il metodo si basa sull'<b>ORGANIZZAZIONE</b>: tenere in ordine la postazione è una <b>priorità</b>.</li><li>Al <b>centro</b> della workstation c'è il <b>vano ghiaccio</b>. Nei vani accanto: <b>speed bottle</b> con succhi, succo di limone/lime, <b>squeezer</b> con gli sciroppi e i <b>soft drink</b>.</li><li>Davanti, verso il cliente, il <b>bar condiment</b> con frutta e decorazioni.</li><li>Le <b>etichette</b> nello speed-rack devono essere <b>visibili a te e ai colleghi</b>. La disposizione può cambiare in base al <b>menù</b> e ai <b>consumi</b> del locale.</li><li>La <b>bottigliera</b> contiene i prodotti a <b>frequenza d'uso media/bassa</b>: più un prodotto si usa, più deve essere facile da raggiungere.</li><li>Il <b>bar top</b> è il piano dove <b>prepari e servi</b> i drink.</li></ul></details>
+<!-- ================= 1.2 ================= -->
+<h3 id="glass">1.2 Cristalleria</h3>
+<div class="key">Ogni bicchiere è adatto a certi drink. <b>Capienza effettiva</b> = quanto liquido ci sta davvero, con o senza ghiaccio. Le misure sono in <b>oz</b> (1 oz ≈ 3 cl).</div>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li>Una preparazione è fatta di <b>ricetta + tecnica + PRESENTAZIONE</b>. Nella presentazione <b>il bicchiere conta più della decorazione</b>.</li><li>I tumbler si dividono in <b>3 macro-categorie</b> (alti, medi, bassi). I calici da vino in <b>2</b> (rosso e bianco).</li><li>Le "<b>altre tipologie</b>" sono bicchieri <b>dedicati a un drink specifico</b> (es. Mule Mug → Moscow Mule, Irish Coffee Mug → Irish Coffee).</li><li>Capacità <b>senza ghiaccio</b>: Irish Coffee Mug <b>9 oz</b>, Hurricane <b>15 oz</b>, Snifter <b>6 oz</b>.</li></ul></details>
+<h4>Famiglia dei ROCK</h4>
+<p class="fam">Vetro temperato, forma troncoconica squadrata → <b>infrangibili, resistono agli sbalzi termici, impilabili</b>. Pensati per locali con <b>tanto lavoro</b>.</p>
+<div class="grid ill">
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M24 12 L76 12 L70 112 L30 112 Z"/><path class="l" d="M27 50 L73 50 L70 104 L30 104 Z" opacity=".55"/><path class="t" d="M38 60V104M50 60V104M62 60V104"/><path class="s" d="M30 104 H70"/></svg>
+    <h5>Rock Juice</h5><p>Long drink</p><span class="cap">5/6 oz con ghiaccio</span>
+    <div class="tec">Build · Mix &amp; Pour · Muddle · Shake &amp; Pour</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M20 30 L80 30 L72 112 L28 112 Z"/><path class="l" d="M23 60 L77 60 L72 104 L28 104 Z" opacity=".55"/><path class="t" d="M38 68V104M50 68V104M62 68V104"/><path class="s" d="M28 104 H72"/></svg>
+    <h5>Double Rock</h5><p>Alternativa al Rock Juice, <b>aperitivi</b></p><span class="cap">5/6 oz con ghiaccio</span>
+    <div class="tec">Build · Mix &amp; Pour · Muddle · Shake &amp; Strain with Ice</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M26 46 L74 46 L68 112 L32 112 Z"/><path class="l" d="M29 70 L71 70 L68 104 L32 104 Z" opacity=".55"/><path class="t" d="M40 76V104M50 76V104M60 76V104"/><path class="s" d="M32 104 H68"/></svg>
+    <h5>Rock Medium</h5><p>Pre-dinner e after-dinner</p><span class="cap">4 ½ oz con ghiaccio</span>
+    <div class="tec">Build · Mix &amp; Pour · Muddle · Shake &amp; Strain with Ice</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M30 58 L70 58 L66 112 L34 112 Z"/><path class="l" d="M32 84 L68 84 L66 104 L34 104 Z" opacity=".7"/><path class="s" d="M34 104 H66"/></svg>
+    <h5>Short Glass</h5><p>Singoli distillati, con o senza ghiaccio</p><span class="cap">5 oz senza · 2 ½ oz con ghiaccio</span>
+    <div class="tec">Neat</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M38 70 L62 70 L59 112 L41 112 Z"/><path class="l" d="M39 80 L61 80 L60 100 L40 100 Z" opacity=".75"/><path class="s" d="M40 100 H60"/></svg>
+    <h5>Shot Glass</h5><p>"Shottini" da bere d'un fiato</p><span class="cap">1 ½ oz (da 1 a 2)</span>
+    <div class="tec">Build · Mix &amp; Pour · Shake &amp; Strain</div>
+  </div>
+</div>
+
+<h4>Famiglia dei TUMBLER</h4>
+<p class="fam">Cilindrici, vetro fine e fondo spesso → <b>eleganti ma fragili</b>, non impilabili. <b>Poco adatti ai locali con ritmi alti.</b></p>
+<div class="grid ill">
+  <div class="card">
+    <svg viewBox="0 0 100 120"><rect class="g" x="36" y="8" width="28" height="104" rx="2"/><rect class="l" x="38" y="40" width="24" height="60" opacity=".55"/><path class="s" d="M36 100 H64"/>
+    <rect class="g" x="72" y="40" width="22" height="72" rx="2" opacity=".9"/><path class="s" d="M72 100 H94"/></svg>
+    <h5>Tumbler Alti</h5><p>Long drink. <b>Collins</b> = alto e stretto · <b>Highball</b> = più basso e largo</p><span class="cap">4–7 oz con ghiaccio</span>
+    <div class="tec">Build · Mix &amp; Pour</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><rect class="g" x="28" y="50" width="44" height="62" rx="2"/><rect class="l" x="30" y="70" width="40" height="30" opacity=".55"/><path class="s" d="M28 100 H72"/></svg>
+    <h5>Tumbler Medi</h5><p>Pre/after-dinner con ghiaccio</p><span class="cap">4–6 oz con ghiaccio</span>
+    <div class="tec">Build · Mix &amp; Pour · Shake &amp; Strain with Ice</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><rect class="g" x="22" y="62" width="56" height="50" rx="3"/><rect class="l" x="24" y="82" width="52" height="18" opacity=".7"/><path class="s" d="M22 100 H78"/></svg>
+    <h5>Tumbler Bassi</h5><p>Distillati lisci, con o senza ghiaccio (es. <b>Old Fashioned</b>)</p><span class="cap">5–10 oz senza ghiaccio</span>
+    <div class="tec">Neat</div>
+  </div>
+</div>
+
+<h4>COPPE</h4>
+<p class="fam">Per drink <b>senza ghiaccio</b> o con <b>ghiaccio frullato</b> (frozen). Si tengono <b>dallo stelo</b>, così la mano non scalda il drink. La base spessa serve a tenerle in equilibrio.</p>
+<div class="grid ill">
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M12 14 L88 14 L50 72 Z"/><path class="l" d="M22 28 L78 28 L50 70 Z" opacity=".55"/><path class="s" d="M50 72 V110"/><ellipse class="g" cx="50" cy="111" rx="22" ry="4"/></svg>
+    <h5>Doppia Coppa</h5><p>Pre/after-dinner con <b>almeno un ingrediente analcolico</b></p><span class="cap">3 ½ oz senza ghiaccio</span>
+    <div class="tec">Shake &amp; Strain</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M20 24 L80 24 L50 66 Z"/><path class="l" d="M28 35 L72 35 L50 64 Z" opacity=".55"/><path class="s" d="M50 66 V110"/><ellipse class="g" cx="50" cy="111" rx="18" ry="4"/></svg>
+    <h5>Coppa Martini</h5><p>Pre/after-dinner <b>solo con ingredienti alcolici</b></p><span class="cap">2 ½ oz senza ghiaccio</span>
+    <div class="tec">Stir &amp; Strain · Shake &amp; Strain · Build Layers</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M14 22 L86 22 Q84 40 64 44 Q60 56 50 60 Q40 56 36 44 Q16 40 14 22 Z"/><path class="l" d="M38 46 Q50 50 62 46 Q58 56 50 58 Q42 56 38 46Z" opacity=".55"/><path class="s" d="M50 60 V110"/><ellipse class="g" cx="50" cy="111" rx="18" ry="4"/><path d="M14 22 L86 22" stroke="#fff" stroke-width="3" stroke-dasharray="2 3"/></svg>
+    <h5>Coppa Margarita</h5><p>Detta "sombrero": la <b>crosta di sale non tocca il drink</b>. Usata anche per i frozen</p><span class="cap">4 ½ oz senza ghiaccio</span>
+    <div class="tec">Shake &amp; Strain · Blended</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M16 40 L84 40 Q82 66 50 68 Q18 66 16 40 Z"/><path class="l" d="M20 48 L80 48 Q76 64 50 65 Q24 64 20 48Z" opacity=".55"/><path class="s" d="M50 68 V110"/><ellipse class="g" cx="50" cy="111" rx="20" ry="4"/></svg>
+    <h5>Coppa Champagne</h5><p>Pre/after-dinner e champagne "alla classica"</p><span class="cap">3–4 ½ oz senza ghiaccio</span>
+    <div class="tec">Shake &amp; Strain · Stir &amp; Strain · Sparkling</div>
+  </div>
+</div>
+
+<h4>Altre tipologie</h4>
+<div class="grid ill">
+  <div class="card">
+    <svg viewBox="0 0 100 120"><rect class="cu" x="22" y="40" width="46" height="72" rx="3"/><path class="s" d="M68 54 Q88 56 86 76 Q84 96 68 98"/><path d="M28 48 V104" stroke="#fff" stroke-width="3" opacity=".35"/></svg>
+    <h5>Mule Mug</h5><p>Per il <b>Moscow Mule</b>. In rame (o acciaio rivestito). <b>Non va in lavastoviglie</b></p><span class="cap">4–6 oz con ghiaccio</span>
+    <div class="tec">Build</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M32 14 L68 14 Q66 66 58 78 L42 78 Q34 66 32 14 Z"/><path class="l" d="M35 34 L65 34 Q63 64 57 74 L43 74 Q37 64 35 34Z" fill="#6b3f22" opacity=".8"/><path class="l" d="M33 22 L67 22 L66 34 L34 34Z" fill="#f4ecdc"/><path class="s" d="M34 34 Q16 36 20 54 Q24 66 38 64"/><path class="s" d="M50 78 V104"/><ellipse class="g" cx="50" cy="105" rx="16" ry="4"/></svg>
+    <h5>Irish Coffee Mug</h5><p>Vetro <b>resistente al calore</b>, con manico per non scottarsi</p><span class="cap">~9 oz</span>
+    <div class="tec">Build · PreHeat</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M43 20 Q38 46 45 58 Q36 68 44 78 Q50 82 56 78 Q64 68 55 58 Q62 46 57 20 Z"/><path class="l" d="M45 64 Q40 70 45 76 Q50 79 55 76 Q60 70 55 64Z" opacity=".6"/><path class="s" d="M50 82 V110"/><ellipse class="g" cx="50" cy="111" rx="13" ry="3.5"/></svg>
+    <h5>Calice da Grappa</h5><p>Grappa giovane → calice <b>stretto o a tulipano</b>. Grappa invecchiata → calice <b>panciuto (balloon)</b></p><span class="cap">~2 oz</span>
+    <div class="tec">Build</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M40 8 L60 8 Q63 58 50 70 Q37 58 40 8 Z"/><path class="l" d="M41 26 L59 26 Q60 58 50 67 Q40 58 41 26Z" opacity=".55"/><g fill="#fff" opacity=".8"><circle cx="48" cy="40" r="1.4"/><circle cx="53" cy="50" r="1.2"/><circle cx="47" cy="56" r="1"/></g><path class="s" d="M50 70 V110"/><ellipse class="g" cx="50" cy="111" rx="14" ry="3.5"/></svg>
+    <h5>Flûte</h5><p>Vini frizzanti, prosecco, champagne e cocktail <b>sparkling</b> senza ghiaccio</p><span class="cap">~3 ½ oz</span>
+    <div class="tec">Build · Sparkling</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M32 6 Q28 28 40 52 Q46 66 42 82 Q50 90 58 82 Q54 66 60 52 Q72 28 68 6 Z"/><path class="l" d="M34 22 Q34 36 42 52 Q48 66 44 80 Q50 86 56 80 Q52 66 58 52 Q66 36 66 22Z" fill="#f08a5d" opacity=".65"/><path class="s" d="M50 88 V108"/><ellipse class="g" cx="50" cy="109" rx="16" ry="4"/></svg>
+    <h5>Hurricane</h5><p>Forma sinuosa che mette in risalto i colori: <b>tropicali, Coladas</b>, long drink fruttati</p><span class="cap">~15 oz</span>
+    <div class="tec">Build · Mix &amp; Pour · Blended</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M38 24 Q30 54 36 70 Q50 84 64 70 Q70 54 62 24 Z"/><path class="l" d="M34 60 Q36 72 50 76 Q64 72 66 60Z" fill="#c98a3c" opacity=".7"/><path class="s" d="M50 80 V110"/><ellipse class="g" cx="50" cy="111" rx="16" ry="4"/></svg>
+    <h5>Snifter</h5><p>Fa <b>ossigenare</b> il liquido e porta gli odori verso l'alto. Si usa per la <b>degustazione</b> di distillati</p><span class="cap">~6 oz</span>
+    <div class="tec">Build · Neat</div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 100 120"><path class="g" d="M8 14 Q4 48 16 60 Q28 70 40 60 Q52 48 48 14 Z"/><path class="l" d="M7 40 Q8 54 16 60 Q28 68 40 60 Q48 54 49 40Z" fill="#8c2f39" opacity=".7"/><path class="s" d="M28 66 V110"/><ellipse class="g" cx="28" cy="111" rx="14" ry="3.5"/>
+    <path class="g" d="M62 28 Q58 56 68 64 Q76 70 84 64 Q94 56 90 28 Z"/><path class="l" d="M60 46 Q62 60 68 64 Q76 68 84 64 Q90 60 92 46Z" fill="#e8d27a" opacity=".7"/><path class="s" d="M76 69 V110"/><ellipse class="g" cx="76" cy="111" rx="12" ry="3.5"/></svg>
+    <h5>Calici da vino</h5><p><b>Rosso</b> = panciuto, larga apertura per ossigenare. <b>Bianco</b> = più piccolo, diffonde gli aromi. Usati anche per lo <b>Spritz</b></p><span class="cap">10–15 oz</span>
+    <div class="tec">Build</div>
+  </div>
+</div>
+
+<div class="key">🧠 <b>Trucco per ricordare</b>
+<br>• <b>Con ghiaccio</b> → rock e tumbler alti/medi (circa 4–6 oz di liquido).
+<br>• <b>Senza ghiaccio</b> → coppe, flûte, snifter.
+<br>• Martini = <b>solo alcol</b>. Doppia coppa = <b>c'è anche un analcolico</b>.
+<br>• Il più grande è l'<b>Hurricane</b> (15 oz), il più piccolo lo <b>Shot</b> (1 ½ oz).</div>
+
+<!-- ================= 1.3 ================= -->
+<h3 id="tools">1.3 Attrezzatura</h3>
+<h4>⭐ Gli strumenti fondamentali</h4>
+<div class="grid ill">
+  <div class="card">
+    <svg viewBox="0 0 120 120"><rect class="dk" x="50" y="56" width="20" height="30" rx="6"/><path class="dk" d="M48 62 h24 M48 70 h24 M48 78 h24" stroke="var(--bg)" stroke-width="2"/><path class="m" d="M56 56 L58 14 L64 10 L62 56 Z"/><path class="m" d="M57 86 L57 112 L63 112 L63 86 Z"/></svg>
+    <h5>Metal Pour / Pourer</h5><p><b>Lo strumento principe del Global Bartending™.</b> Se impari a usarlo bene, versi dosi precise direttamente dalla bottiglia. È fatto di acciaio inox, valvola e guarnizione in caucciù.</p>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 120 120"><path class="m" d="M62 6 L98 6 L91 114 L69 114 Z"/><path class="m" d="M20 42 L52 42 L48 114 L24 114 Z"/><text x="80" y="64" text-anchor="middle" font-size="11" class="dk">28/30</text><text x="36" y="82" text-anchor="middle" font-size="10" class="dk">16-20</text></svg>
+    <h5>Boston Shaker</h5><p>È composto da un <b>tin da 28/30 oz</b> e da un <b>half tin da 16/18/20 oz</b>, che fa da "tappo". Si usa per la <b>shakerata</b>.</p>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 120 120"><rect class="m" x="50" y="8" width="20" height="18" rx="3"/><path class="m" d="M42 26 L78 26 L86 52 L34 52 Z"/><g class="dk"><circle cx="52" cy="40" r="1.5"/><circle cx="60" cy="40" r="1.5"/><circle cx="68" cy="40" r="1.5"/></g><path class="m" d="M34 52 L86 52 L78 114 L42 114 Z"/><text x="76" y="20" font-size="10" class="dk">tappo</text><text x="90" y="42" font-size="10" class="dk">filtro</text><text x="86" y="86" font-size="10" class="dk">corpo</text></svg>
+    <h5>Cobbler Shaker</h5><p>L'antenato del Boston (<b>1884</b>). Ha <b>3 parti: corpo, filtro e tappo</b>.</p>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 120 120"><path class="m" d="M38 10 L82 10 L64 58 L56 58 Z"/><rect class="m" x="52" y="56" width="16" height="8" rx="2"/><path class="m" d="M56 62 L64 62 L76 112 L44 112 Z"/></svg>
+    <h5>Jigger</h5><p>Due coni metallici uniti per il vertice, ognuno con una sua misura. Nel metodo Global si usa <b>solo per i prodotti che non puoi misurare col pourer</b> (per densità o tipo di contenitore).</p>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 120 120"><circle class="m" cx="48" cy="60" r="30"/><circle cx="48" cy="60" r="30" fill="none" stroke="var(--ink)" stroke-width="5" stroke-dasharray="2 3" opacity=".6"/><g class="dk"><circle cx="40" cy="52" r="2"/><circle cx="52" cy="52" r="2"/><circle cx="46" cy="64" r="2"/><circle cx="58" cy="64" r="2"/><circle cx="40" cy="72" r="2"/></g><rect class="m" x="76" y="54" width="38" height="12" rx="5"/></svg>
+    <h5>Strainer</h5><p>Filtra il drink che hai preparato nel Boston o nel mixing glass e <b>trattiene il ghiaccio</b>.</p>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 120 120"><path class="g" d="M28 26 L92 26 L88 112 L32 112 Z"/><path class="s" d="M28 26 L20 20"/><path class="t" d="M34 50 L86 90 M34 90 L86 50 M34 70 L60 50 M60 50 L86 70 M34 70 L60 90 M60 90 L86 70"/><path class="s" d="M80 4 L52 104" stroke-dasharray="3 2"/><ellipse class="m" cx="51" cy="106" rx="5" ry="3"/></svg>
+    <h5>Mixing Glass + Bar Spoon</h5><p>Nel mixing glass si mescola il drink "a vista" con il <b>bar spoon</b>, il cucchiaio dal gambo lungo a spirale.</p>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 120 120"><g transform="rotate(-35 60 60)"><rect class="m" x="52" y="6" width="16" height="80" rx="8"/><rect class="dk" x="50" y="84" width="20" height="28" rx="4"/></g></svg>
+    <h5>Muddler</h5><p>Il pestello per i <b>muddle cocktail</b>, come il <b>Mojito</b> e la <b>Caipiriña</b>.</p>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 120 120"><rect class="g" x="48" y="10" width="24" height="104" rx="4"/><path class="s" d="M48 20 h8 M48 32 h12 M48 44 h8 M48 56 h12 M48 68 h8 M48 80 h12 M48 92 h8"/><path class="g" d="M36 10 L84 10 L80 4 L40 4Z"/></svg>
+    <h5>Exacto Pour / Pour Check</h5><p>Una colonnina graduata (oz/ml) per <b>allenarti</b> a fare versate precise.</p>
+  </div>
+</div>
+
+<h4>Tutti gli altri strumenti</h4>
+<div class="tbl"><table>
+<tr><th>Strumento</th><th>A cosa serve</th></tr>
+<tr><td>Store 'n pour</td><td>Il tappo della speed bottle. È anche <b>uno strumento di misura</b>, per succhi e pre-mix</td></tr>
+<tr><td>Speed bottle</td><td>Bottiglia per succhi o pre-mix</td></tr>
+<tr><td>Squeezer</td><td>Contenitore per sciroppi, con la punta stretta per piccole dosi</td></tr>
+<tr><td>Blender</td><td>Frullatore da almeno <b>22.000 giri/min</b>, per Coladas e Frozen. <i>Ricordati il tappo!</i></td></tr>
+<tr><td>Ice crusher</td><td>Tritaghiaccio, manuale o elettrico</td></tr>
+<tr><td>Ice scoop</td><td>Paletta per il ghiaccio: <b>1 paletta piena ≈ il ghiaccio per un long drink</b></td></tr>
+<tr><td>Fruit/Ice tongs</td><td>Pinze per prendere frutta o singoli cubetti senza toccarli con le mani</td></tr>
+<tr><td>Ice bucket</td><td>"Seau à glace": cestello con ghiaccio <b>e acqua</b> per tenere fredde vino e bollicine</td></tr>
+<tr><td>Glass rimmer</td><td>Contenitore a più ripiani per le crostine (sale, zucchero). La spugna col lime fa da "collante"</td></tr>
+<tr><td>Lime squeezer / Mexican elbow</td><td>Spreme il lime direttamente nel drink</td></tr>
+<tr><td>Spremiagrumi</td><td>Elettrico o manuale</td></tr>
+<tr><td>Soda gun</td><td>"Pistola" collegata a gas e serbatoi di post-mix (cola, soda, lemon) o succhi</td></tr>
+<tr><td>Bar mat</td><td>Tappetino di gomma che raccoglie le spillate</td></tr>
+<tr><td>Bar caddy</td><td>Contenitore per cannucce e napkins</td></tr>
+<tr><td>Napkins</td><td>Dicono al cliente che il drink sta arrivando e gli evitano la mano gelata</td></tr>
+<tr><td>Bar condiment</td><td>Contenitore a vaschette per frutta e decorazioni</td></tr>
+<tr><td>Coltelli, tagliere</td><td>Per tagliare la frutta e preparare le decorazioni</td></tr>
+<tr><td>Apribottiglie e cavatappi</td><td>Per il vino e i tappi a corona</td></tr>
+</table></div>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li><b>Apribottiglie</b>: da muro, <b>speed opener</b> (a lama piatta) o cavatappi. Il <b>tappo a corona</b> è quello di birra, Crodino, ginger ale.</li><li><b>Bar spoon</b>: si usa nel bicchiere, nel Boston o nel mixing glass. <b>Muddler</b>: esiste in vari materiali.</li><li><b>Blender</b>: caraffa in <b>plastica</b> e lame in <b>acciaio inox</b>. <b>Boston</b>: serve per "la shakerata", la tecnica più <b>iconica</b> del bartender.</li><li><b>Jigger</b>: uno dei <b>primi strumenti di misura</b> del bar, graduato in <b>oz o cl</b>.</li><li><b>Ice bucket</b>: per <b>vino, spumanti e champagne</b>. <b>Lime squeezer</b>: funziona come uno <b>schiaccianoci</b>.</li><li><b>Mixing glass</b>: esiste in varie forme. <b>Cobbler</b>: in acciaio, vetro o alluminio. <b>Soda gun</b>: velocizza il servizio.</li><li><b>Squeezer</b>: punta stretta. <b>Tagliere</b>: in plastica. <b>Ice crusher manuale</b>: "ti risparmia la palestra" 😄. <b>Bar condiment</b>: vaschette removibili.</li><li>Partner per l'attrezzatura citato dal libro: <b>PRO BAR</b> (www.attrezzaturabarman.it).</li></ul></details>
+<!-- ================= 1.4 ================= -->
+<h3 id="hyg">1.4 Norme igieniche</h3>
+<div class="key"><b>D.Lgs. 193/2007</b> → <b>autocontrollo</b> secondo il <b>metodo HACCP</b> (<i>Hazard Analysis and Critical Control Points</i>). Ogni azienda deve avere il <b>M.A.A.I.</b> (Manuale Aziendale di Autocontrollo dell'Igiene). Tieni sempre d'occhio pulizia e temperatura di magazzini e frigoriferi.</div>
+<div class="two">
+  <div class="box">
+    <h4>🧼 Mani: lavale SEMPRE, soprattutto dopo…</h4>
+    <ul><li>il bagno</li><li>la pausa</li><li>aver toccato rifiuti</li><li>aver toccato superfici o utensili sporchi</li><li>aver fumato, mangiato, tossito o starnutito</li></ul>
+    <h4>Il lavaggio corretto</h4>
+    <ul><li>Lavabo a pedale o elettronico</li><li>Sapone germicida</li><li>Sfrega bene mani e unghie</li><li>Asciuga con carta o aria calda</li><li>Butta la carta in un cestino a pedale</li></ul>
+  </div>
+  <div class="box">
+    <h4>👔 Durante il servizio</h4>
+    <ul><li>Niente orologi, anelli, bracciali, orecchini o collane</li><li>Capelli legati</li><li>Tagli e ferite protetti</li><li>Divisa in ordine e pulita</li><li>Cambiarsi prima di iniziare il turno</li></ul>
+  </div>
+</div>
+<div class="box no" style="margin-top:12px">
+  <h4>🚫 Rigorosamente vietato</h4>
+  <ul><li>Fumare o comportarsi in modo poco professionale dietro il banco</li><li><b>Travasare un prodotto da una bottiglia all'altra</b>, anche della stessa marca → <b>legge sull'antisofisticazione</b></li><li>Toccare cibo o bevande senza aver protetto tagli e ferite</li><li>Toccarsi faccia, naso, bocca, orecchie o capelli</li></ul>
+  <p style="margin:6px 0 0;font-size:14px">Il rischio è una <b>multa</b> o la <b>chiusura temporanea</b> del locale, oltre a una brutta immagine difficile da recuperare.</p>
+</div>
+
+<!-- ================= QUIZ ================= -->
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li><b>Autocontrollo</b> significa che sono <b>gli operatori stessi</b> a individuare i rischi e a prevenirli.</li><li>L'HACCP riguarda tutta la filiera: <b>produzione, trasporto, vendita e somministrazione</b>. Il M.A.A.I. contiene anche il <b>piano di pulizia</b>.</li><li>L'<b>igiene personale</b> è fondamentale: le mani vanno <b>lavate E disinfettate</b>. Se tossisci o starnutisci nella mano, lavala subito.</li><li>Sapone <b>liquido germicida</b>, meglio se <b>disinfettante</b>. Risciacqua con <b>abbondante acqua</b>. Cestino a <b>pedale</b>.</li><li>I <b>gioielli</b> sono un pericolo per la <b>sicurezza</b> e un veicolo di <b>microrganismi</b>. Capelli lunghi <b>legati</b>, abiti puliti.</li><li>Il fumo è vietato anche nell'<b>area di servizio</b>.</li><li>Conseguenze: <b>multa</b> o <b>chiusura temporanea</b>, più un'<b>immagine negativa difficile da cambiare</b>. Un comportamento impeccabile dà invece un'immagine positiva.</li></ul></details>
+<h3 id="quiz1">✍️ Quiz capitolo 1</h3>
+<p style="color:var(--muted);font-size:14px">Prova a rispondere ad alta voce, poi clicca sulla domanda per vedere la risposta.</p>
+<div class="quiz">
+  <details><summary>1. Perché il vano ghiaccio sta al centro della workstation?</summary><p>Perché raffredda per contatto i vani vicini e tiene succhi, sciroppi e frutta alla giusta temperatura, come richiede la normativa HACCP.</p></details>
+  <details><summary>2. Che differenza c'è tra speed-rack e bottigliera?</summary><p>Lo speed-rack contiene gli alcolici che usi più spesso (altissima frequenza) ed è a portata di mano. La bottigliera contiene quelli a media e bassa frequenza.</p></details>
+  <details><summary>3. Com'è fatto lo speed-rack di tipo A?</summary><p>Tequila · Triple Sec · Gin · Rum Añejo · Rum Bianco · Vodka.</p></details>
+  <details><summary>4. Locale con tantissimo lavoro: scegli rock o tumbler? Perché?</summary><p>Rock: sono in vetro temperato, infrangibili, resistono agli sbalzi termici e sono impilabili. I tumbler sono fragili.</p></details>
+  <details><summary>5. Drink pre-dinner senza ghiaccio fatto solo di alcolici: che coppa usi?</summary><p>La coppa Martini (2 ½ oz). Se ci fosse anche un ingrediente analcolico useresti la doppia coppa (3 ½ oz).</p></details>
+  <details><summary>6. Che differenza c'è tra un Collins e un Highball?</summary><p>Sono entrambi tumbler alti. Il Collins è più alto e stretto, l'Highball più basso e largo.</p></details>
+  <details><summary>7. Quali sono le due parti del Boston shaker?</summary><p>Il tin da 28/30 oz e l'half tin da 16/18/20 oz, che fa da tappo.</p></details>
+  <details><summary>8. In quante parti si divide il Cobbler shaker?</summary><p>In 3 parti: corpo, filtro e tappo. Esiste dal 1884.</p></details>
+  <details><summary>9. Nel metodo Global Bartending, quando si usa il jigger?</summary><p>Solo per i prodotti che, per densità o tipo di contenitore, non si possono misurare con il pourer.</p></details>
+  <details><summary>10. Un collega vuole versare il gin da una bottiglia quasi vuota in un'altra della stessa marca. Cosa gli dici?</summary><p>Che non può: travasare prodotti tra bottiglie, anche della stessa marca, è vietato dalla legge sull'antisofisticazione.</p></details>
+  <details><summary>11. Qual è il bicchiere per lo Spritz?</summary><p>Il calice da vino (10–15 oz).</p></details>
+  <details><summary>12. Perché la coppa Margarita ha quella forma "a sombrero"?</summary><p>Così puoi fare la crosta di sale sul bordo senza che il sale tocchi il drink.</p></details>
+  <details><summary>13. Grappa invecchiata: che calice usi?</summary><p>Uno panciuto, come il balloon, che esalta i profumi. Per la grappa giovane serve invece un calice stretto o a tulipano.</p></details>
+  <details><summary>14. Cosa significa HACCP e quale decreto lo introduce in Italia?</summary><p>Hazard Analysis and Critical Control Points. Lo introduce il D.Lgs. 193/2007, che prevede l'autocontrollo.</p></details>
+</div>
+
+<!-- ================= CAPITOLO 2 ================= -->
+<h2 class="chap"><small>Capitolo 2 · pp. 43–73</small>Cocktails</h2>
+<div class="key">📜 <b>Un po' di storia.</b> La parola "cocktail" compare per la prima volta sul <b>Balance and Columbian Repository</b> del <b>13 maggio 1806</b>, che lo definisce una bevanda stimolante fatta di superalcolici, zucchero, acqua e amari. Nel <b>1862</b> esce la prima guida con ricette di cocktail. Dentro c'erano anche <b>10 ricette chiamate "Cocktail"</b>, tutte con gli <b>amari</b>. Sull'origine della parola esistono molte leggende. La miscelazione cresce nella seconda metà dell'800 fino al <b>proibizionismo</b>, quando i grandi barman americani si trasferiscono in Europa e rendono famosi locali <b>tuttora leggendari</b>.</div>
+
+<h3 id="pour">2.1 Versate</h3>
+<p>Ogni versata ha sempre <b>3 tempi</b>:</p>
+<div class="steps">
+  <div><b>1 · PUNTO</b><span>Appoggi la punta del pourer sul bordo del Boston o del bicchiere</span></div>
+  <div><b>2 · APRO</b><span>Capovolgi la bottiglia: il flusso deve essere <b>perpendicolare</b> al piano</span></div>
+  <div><b>3 · CHIUDO</b><span>Chiudi con un movimento <b>secco del braccio, non del polso</b>. La punta torna esattamente dove era partita</span></div>
+</div>
+
+<div class="two" style="margin-top:14px">
+  <div class="card ill" style="text-align:center">
+    <svg viewBox="0 0 180 150" style="height:140px"><use href="#btl" x="90" y="112"/>
+      <ellipse cx="90" cy="86" rx="22" ry="11" fill="var(--accent-soft)" stroke="var(--ink)" stroke-width="2"/>
+      <rect x="108" y="62" width="9" height="20" rx="4.5" fill="var(--accent-soft)" stroke="var(--ink)" stroke-width="2"/>
+      <path d="M70 114 L110 114 L106 146 L74 146Z" class="m"/>
+      <text x="122" y="70" font-size="13" font-weight="700" fill="var(--accent)">↑ pollice</text></svg>
+    <h5>FOREHAND</h5><p><b>Pollice rivolto verso l'alto.</b> È la presa "naturale", da fare con la destra e con la sinistra.</p>
+  </div>
+  <div class="card ill" style="text-align:center">
+    <svg viewBox="0 0 180 150" style="height:140px"><use href="#btl" x="90" y="112"/>
+      <ellipse cx="90" cy="80" rx="22" ry="11" fill="var(--accent-soft)" stroke="var(--ink)" stroke-width="2"/>
+      <rect x="108" y="84" width="9" height="20" rx="4.5" fill="var(--accent-soft)" stroke="var(--ink)" stroke-width="2"/>
+      <path d="M70 114 L110 114 L106 146 L74 146Z" class="m"/>
+      <text x="124" y="104" font-size="13" font-weight="700" fill="var(--accent)">↓ pollice</text></svg>
+    <h5>BACKHAND</h5><p><b>Pollice rivolto verso il basso.</b> Con il <b>backhand destro</b> la chiusura finisce all'esterno: per riportare la bottiglia dal tuo lato ruoti il braccio tenendo il <b>gomito fermo</b>.</p>
+  </div>
+</div>
+
+<h4>Ogni contenitore ha il suo movimento</h4>
+<div class="tbl"><table>
+<tr><th>Contenitore</th><th>Movimento</th><th>Unità</th></tr>
+<tr><td><b>Bottiglia con metal pour</b></td><td>Flusso continuo, a tempo</td><td>1 conteggio = <b>¼ oz</b></td></tr>
+<tr><td><b>Speed bottle</b> (store 'n pour)</td><td><b>Splash</b>: movimenti verticali</td><td>1 splash = <b>½ oz</b></td></tr>
+<tr><td><b>Squeezer</b></td><td><b>Dash</b>: compressioni ritmiche, servono a far uscire i liquidi densi come gli sciroppi</td><td>1 dash = <b>⅛ oz</b></td></tr>
+</table></div>
+
+<h4>Versate doppie: due mani insieme</h4>
+<div class="two">
+  <div class="card ill" style="text-align:center">
+    <svg viewBox="0 0 180 150" style="height:140px">
+      <use href="#btl" transform="translate(86 112) rotate(-28)"/><use href="#btl" transform="translate(94 112) rotate(28)"/>
+      <path d="M70 114 L110 114 L106 146 L74 146Z" class="m"/></svg>
+    <h5>V-POUR</h5><p><b>Forehand destro + forehand sinistro.</b> Le bottiglie formano una V. È l'<b>unica doppia</b> che si fa con due <b>speed bottle</b>.</p>
+  </div>
+  <div class="card ill" style="text-align:center">
+    <svg viewBox="0 0 180 150" style="height:140px">
+      <use href="#btl" transform="translate(84 112)"/><use href="#btl" transform="translate(96 112) rotate(38)"/>
+      <path d="M70 114 L110 114 L106 146 L74 146Z" class="m"/></svg>
+    <h5>L-POUR</h5><p><b>Backhand sinistro + forehand destro.</b> Le bottiglie formano una L.</p>
+  </div>
+</div>
+<p style="font-size:14px;color:var(--muted)">Ci sono anche le versate <b>miste</b>, in V e in L: bottiglia + speed bottle oppure speed bottle + squeezer.</p>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li>Le versate cambiano in base al <b>prodotto</b> che usi e al <b>tipo di presa</b>.</li><li><b>Versate singole con bottiglia (metal pour)</b>: forehand destro, forehand sinistro, backhand sinistro, backhand destro (quest'ultimo è "leggermente diverso": chiusura esterna e rotazione col gomito fermo).</li><li><b>Versate singole con speed bottle</b>: forehand destro e sinistro, <b>pollice in alto</b>, con gli <b>splash</b> (movimenti verticali).</li><li><b>Versate singole con squeezer</b>: sia in <b>forehand</b> sia in <b>backhand</b>, con i <b>dash</b>.</li><li><b>Versate doppie</b>, elenco completo: bottiglie in <b>V</b> (FH dx + FH sx) e in <b>L</b> (BH sx + FH dx). Speed bottle <b>solo in V</b>. <b>Miste</b>: bottiglia + speed bottle in V (FH sx + FH dx) e in L (BH sx + FH dx); speed bottle + squeezer in V e in L.</li></ul></details>
+<h3 id="oz">2.2 Misurazione in once e conteggio</h3>
+<div class="key">Nel metodo Global si misura in <b>oncia (oz)</b>: <b>1 oz ≈ 3 cl</b> (per l'esattezza 2,96). Il ritmo da tenere è di circa <b>157 bpm</b>, e a quel ritmo <b>ogni conteggio fa uscire ¼ oz</b>.</div>
+<div class="count">
+  <div><b>Bubble</b><i style="--h:12.5%"></i><span>¼ oz</span><small>0,75 cl</small></div>
+  <div><b>Two</b><i style="--h:25%"></i><span>½ oz</span><small>1,5 cl</small></div>
+  <div><b>Three</b><i style="--h:37.5%"></i><span>¾ oz</span><small>2,25 cl</small></div>
+  <div><b>Four</b><i style="--h:50%"></i><span>1 oz</span><small>3 cl</small></div>
+  <div><b>Five</b><i style="--h:62.5%"></i><span>1 ¼ oz</span><small>3,75 cl</small></div>
+  <div><b>Six</b><i style="--h:75%"></i><span>1 ½ oz</span><small>4,5 cl</small></div>
+  <div><b>Sev</b><i style="--h:87.5%"></i><span>1 ¾ oz</span><small>5,25 cl</small></div>
+  <div><b>Eight</b><i style="--h:100%"></i><span>2 oz</span><small>6 cl</small></div>
+</div>
+<div class="two" style="margin-top:12px">
+  <div class="box"><h4>Perché si conta in inglese?</h4><p style="margin:0;font-size:15px">Perché i numeri inglesi sono <b>monosillabi</b>, quindi ogni parola dura lo stesso tempo. L'unico che non lo è, "seven", si accorcia in <b>"SEV"</b>.</p></div>
+  <div class="box"><h4>Perché si parte da "Bubble"?</h4><p style="margin:0;font-size:15px">Quando apri la bottiglia si forma una <b>bolla d'aria</b>, e nel primo tempo esce meno liquido. "Bubble" ha <b>due sillabe</b>, quindi dura un po' di più e compensa.</p></div>
+</div>
+<p style="font-size:14px;color:var(--muted)">Il conteggio è <b>mentale</b>, non si dice ad alta voce. Il ritmo è sempre lo stesso: cambia solo quanto prodotto versi.</p>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li>L'oncia è un'unità di misura di <b>origine anglosassone</b>.</li><li>La <b>bolla d'aria</b> si forma per la <b>forza centrifuga</b> quando porti la bottiglia in versata. Succede quasi sempre, tranne quando la bottiglia è <b>quasi vuota</b> o il movimento è <b>sbagliato</b>. La bolla interrompe il flusso, per questo il primo tempo versa meno.</li><li>Contare a ritmo "non significa fare un concerto davanti ai clienti": è un conteggio <b>mentale</b>.</li></ul></details>
+<h3 id="rules">2.3 Regole di porzione</h3>
+<div class="tbl"><table>
+<tr><th>Regola</th><th>Massimo</th></tr>
+<tr><td><b>Spirito singolo</b> (un solo prodotto alcolico)</td><td><b>1 ½ oz</b></td></tr>
+<tr><td><b>Spiriti multipli</b> (più prodotti alcolici)</td><td><b>2 oz in totale</b></td></tr>
+<tr><td><b>Correttore</b> (es. sciroppo)</td><td><b>½ oz</b></td></tr>
+<tr><td>Alcolico liscio o con ghiaccio, <b>fino a 45%</b></td><td>2 oz</td></tr>
+<tr><td>Alcolico liscio o con ghiaccio, <b>oltre 45%</b></td><td>1 ½ oz (oltre il 75% ancora meno)</td></tr>
+</table></div>
+<p style="font-size:14px;color:var(--muted)">⚠️ <b>Errore di stampa nel libro:</b> a pagina 57 la frase sugli alcolici <b>sopra il 75%</b> si interrompe ("sarebbe bene versare al…") e a pagina 58 non riprende. Probabilmente intendeva "<b>al massimo 1 oz</b>", che è la prassi comune per i prodotti molto forti, ma è una mia deduzione: <b>chiedilo al docente</b>. L'ultima parola sulle porzioni spetta comunque al <b>locale</b>, e la maggior parte dei cocktail bar usa <b>2 oz</b> per tutto.</p>
+
+<h3 id="struct">2.4 Struttura di un cocktail</h3>
+<div class="two">
+  <div class="diagram ill">
+    <svg viewBox="0 0 260 260" role="img" aria-label="Strati di un cocktail nell'ordine di versata">
+      <path d="M70 20 L190 20 L180 240 L80 240 Z" fill="var(--glass)" stroke="var(--ink)" stroke-width="2.5"/>
+      <path d="M79.5 200 L180.5 200 L180 240 L80 240Z" fill="#c98a3c"/>
+      <path d="M77.6 160 L182.4 160 L180.5 200 L79.5 200Z" fill="#e0a24f"/>
+      <path d="M75.8 110 L184.2 110 L182.4 160 L77.6 160Z" fill="#f6c27a"/>
+      <path d="M74.6 84 L185.4 84 L184.2 110 L75.8 110Z" fill="#e06b5d"/>
+      <path d="M73.2 50 L186.8 50 L185.4 84 L74.6 84Z" fill="#cfe8f5"/>
+      <g font-size="13" font-weight="600" fill="#1f1d1a" text-anchor="middle">
+        <text x="130" y="225">1 · Base alcolica</text>
+        <text x="130" y="185">2 · Coad. alcolico</text>
+        <text x="130" y="140">3 · Coad. analcolico</text>
+        <text x="130" y="102">4 · Correttore</text>
+        <text x="130" y="72">5 · Soft drink</text>
+      </g>
+    </svg>
+  </div>
+  <div>
+    <div class="box" style="margin-bottom:8px"><h4>BASE</h4><p style="margin:0">Un distillato (raramente più di uno) che dà la <b>forza alcolica</b>.</p></div>
+    <div class="box" style="margin-bottom:8px"><h4>COADIUVANTI</h4><p style="margin:0">Danno al cocktail il <b>sapore che lo distingue</b>: alcolici (liquori, vini fortificati, vermouth), analcolici (succhi), <b>premix</b> (meglio se fatto fresco), <b>post mix</b> (bevanda gassata + sciroppo, dalla soda gun), soft drink.</p></div>
+    <div class="box"><h4>CORRETTORI</h4><p style="margin:0">Piccole dosi, <b>massimo ½ oz</b>, che cambiano colore, profumo e sapore: <b>sciroppi, bitter e amari</b>.</p></div>
+  </div>
+</div>
+<div class="key">📏 <b>Regola generale.</b> Se nella ricetta ci sono più prodotti della <b>stessa categoria</b>, vanno in <b>dosi uguali</b>. Se ci sono una base e un liquore (spiriti multipli), la <b>base va in dose maggiore</b> del coadiuvante.</div>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li>Le regole di porzione sono <b>linee guida, non regole ferree</b>: servono a bilanciare la stragrande maggioranza dei drink.</li><li><b>Premix</b>: si ottiene <b>frullando succhi e frutta fresca</b> oppure dalla <b>spremitura</b> della frutta. Si può comprare, ma è sempre meglio farlo con prodotti freschi.</li><li><b>Soft drink</b>, 3 tipi: (1) <b>bevande gassate</b> con aromi, estratti o succhi (Coca-Cola, Pepsi, Lemon Soda, Schweppes Tonica); (2) bevande a base di <b>succo, tè o caffè freddi confezionati</b> (Nescafé, Estathé); (3) bevande "<b>funzionali</b>" con vitamine, sali minerali o energizzanti (Red Bull, Monster, Gatorade).</li><li>Le proporzioni tra base, coadiuvante e correttore <b>dipendono dalle caratteristiche</b> del cocktail.</li></ul></details>
+<h3 id="deco">2.5 Decorazione</h3>
+<div class="two">
+  <div class="card ill">
+    <svg viewBox="0 0 100 120"><path class="g" d="M20 24 L80 24 L50 66 Z"/><path class="l" d="M28 35 L72 35 L50 64 Z" opacity=".5"/><path class="s" d="M62 14 L44 54"/><ellipse cx="47" cy="48" rx="6" ry="4.5" fill="#7a8f3a" stroke="var(--ink)" stroke-width="1.5"/><path class="s" d="M50 66 V110"/><ellipse class="g" cx="50" cy="111" rx="18" ry="4"/></svg>
+    <h5>Complementare</h5><p>Sta <b>a contatto con il drink</b> e ne cambia il gusto. Esempio: l'<b>oliva nel Martini</b>.</p>
+  </div>
+  <div class="card ill">
+    <svg viewBox="0 0 100 120"><path class="g" d="M14 22 L86 22 Q84 40 64 44 Q60 56 50 60 Q40 56 36 44 Q16 40 14 22 Z"/><path d="M14 22 L86 22" stroke="#fff" stroke-width="4" stroke-dasharray="2 2"/><path d="M14 22 L86 22" stroke="var(--ink)" stroke-width="1" opacity=".4" stroke-dasharray="1 3"/><path class="s" d="M50 60 V110"/><ellipse class="g" cx="50" cy="111" rx="18" ry="4"/><circle cx="84" cy="24" r="9" fill="#9cc94a" stroke="var(--ink)" stroke-width="1.5"/></svg>
+    <h5>Supplementare</h5><p>Tocca <b>solo il bicchiere</b>. Spesso è solo estetica, ma a volte serve anche al gusto. Esempio: la <b>crosta di sale del Margarita</b>.</p>
+  </div>
+</div>
+
+<h3>2.6 Famiglie dei drink</h3>
+<div class="figs">
+  <div class="fig"><h5>Aperitivi / Pre-Dinner</h5><div class="where">Prima del pasto</div><p>Servono ad "aprire lo stomaco". Hanno <b>almeno un ingrediente aperitivo</b>, sono <b>secchi</b> e di solito la parte alcolica domina.</p></div>
+  <div class="fig"><h5>After-Dinner</h5><div class="where">Dopo il pasto</div><p>Ce ne sono di 2 tipi. <b>Digestivi</b>: poco dolci, con almeno un ingrediente digestivo. <b>Cremosi</b>: un'alternativa alcolica al dolce. Si servono on the rocks o straight up.</p></div>
+  <div class="fig"><h5>Long Drinks</h5><div class="where">Lontano dai pasti</div><p>Dissetano e rinfrescano. Sempre <b>on the rocks</b>, per un totale di <b>5–6 oz</b>. La parte analcolica è <b>almeno il doppio</b> di quella alcolica.</p>
+    <div class="ratio"><span style="flex:1">alcol</span><span style="flex:2">analcolico (≥ 2×)</span></div></div>
+</div>
+
+<h3 id="tech">2.7 Tecniche di preparazione</h3>
+<div class="key">La <b>ricetta</b> comprende ingredienti, dosi, bicchiere e decorazione. Insieme alla ricetta va imparata anche la <b>tecnica di preparazione</b>, cioè il metodo con cui la esegui.</div>
+<div class="tbl"><table class="tech">
+<tr><th>Tecnica</th><th>Come si fa</th><th>Quando</th></tr>
+<tr><td><b>Neat</b></td><td>Versi il prodotto liscio direttamente nel bicchiere, seguendo le dosi del locale o le regole di porzione</td><td>Distillati bevuti da soli</td></tr>
+<tr><td><b>Build</b></td><td>Costruisci il drink <b>direttamente nel bicchiere</b>, versando gli ingredienti uno dopo l'altro</td><td>Drink on the rocks</td></tr>
+<tr><td><b>Build Layers</b></td><td>Versi a <b>strati</b>, dal più pesante (peso specifico più alto) al più leggero, se serve con il bar spoon</td><td>Drink a strati, per l'effetto scenico</td></tr>
+<tr><td><b>PreHeat</b></td><td>Come il Build, ma <b>prima scaldi il bicchiere</b>, che deve resistere al calore</td><td>Drink caldi (es. Irish Coffee)</td></tr>
+<tr><td><b>Sparkling</b></td><td><b>Con frutta:</b> metti 1 oz di purea nel Boston, aggiungi il gassato e il ghiaccio, mescoli col bar spoon, filtri nel bicchiere raffreddato e rabbocchi col gassato.<br><b>Con alcolici:</b> max <b>¾ oz</b> di alcolico nella <b>flûte congelata</b>, poi riempi col gassato</td><td>Drink con vini mossi, spumante o champagne</td></tr>
+<tr><td><b>Shake &amp; Pour</b></td><td>Metti gli ingredienti nel rock glass o nel Boston, shakeri con ghiaccio e <b>riversi tutto</b> (ghiaccio compreso) nel bicchiere</td><td></td></tr>
+<tr><td><b>Mix &amp; Pour</b></td><td>Agiti gli ingredienti nel Boston <b>senza ghiaccio</b> (o nel mixer elettrico), poi li versi nel <b>rock glass colmo di ghiaccio</b>. Così il drink <b>non si annacqua</b> ma si ossigena</td><td></td></tr>
+<tr><td><b>Shake &amp; Strain</b></td><td>Raffreddi la coppa (ghiaccio e acqua, o tritato). Ingredienti nel Boston, ghiaccio fino a <b>¾</b>, shakeri forte per circa <b>10 secondi</b>, poi filtri nella coppa svuotata</td><td>Coppa Martini o doppia coppa, senza ghiaccio</td></tr>
+<tr><td><b>Shake &amp; Strain with Ice</b></td><td>Come lo Shake &amp; Strain, ma filtri in un <b>bicchiere pieno di ghiaccio</b></td><td><b>Sour on the rocks</b></td></tr>
+<tr><td><b>Stir &amp; Strain</b></td><td>Raffreddi coppa e mixing glass con ghiaccio, mescolando, finché il vetro è <b>gelato</b>. Togli ghiaccio e acqua, versi gli ingredienti, aggiungi ghiaccio e mescoli piano col bar spoon fino a ottenere diluizione e temperatura giuste. Poi filtri con lo strainer</td><td>Coppa Martini o doppia coppa</td></tr>
+<tr><td><b>Muddle</b></td><td>Nel rock glass pesti <b>½ lime + 2 Ts</b> (table spoon) di <b>zucchero di canna</b>, più altra frutta se la ricetta lo dice. Aggiungi ghiaccio (di solito tritato) e gli ingredienti, poi una shakerata brevissima oppure mescoli col bar spoon</td><td>Pestati (Mojito, Caipiriña)</td></tr>
+<tr><td><b>Blended</b></td><td>Raffreddi il bicchiere. Ingredienti nel blender più ghiaccio: <b>1 paletta e ½ per i Frozen</b>, <b>1 paletta scarsa per le Coladas</b>. Alterni velocità bassa e alta <b>ogni 4 secondi</b>: dopo <b>10–15 secondi</b> è pronto</td><td>Frozen e Coladas</td></tr>
+</table></div>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li><b>Pre-dinner</b>: favoriscono l'apertura dello stomaco per accogliere un pasto. <b>Long drink</b>: grazie al rapporto analcolico ≥ 2× alcolico si possono bere <b>in ogni momento della giornata</b> ("magari non a colazione!").</li><li><b>Tecnica di preparazione</b> = il processo di miscelazione con cui ottieni una bevanda da uno o più ingredienti. Ogni cocktail ha una <b>ricetta</b> che permette di <b>riprodurlo sempre allo stesso modo</b>.</li><li><b>Mix &amp; Pour</b>: ossigena il drink come lo Shake &amp; Pour, ma <b>senza annacquarlo</b>. <b>Stir &amp; Strain</b>: il vetro va fatto "letteralmente congelare".</li><li><b>Muddle</b>: oltre al lime puoi <b>pestare o pressare</b> altra frutta. <b>Blended</b>: alla fine versi <b>l'intero prodotto</b> nel bicchiere.</li></ul></details>
+<h3 id="global">2.8 Metodo Global Bartending™: Speed Working</h3>
+<div class="key">L'obiettivo è preparare i cocktail ordinati <b>nel minor tempo possibile</b>. Le ricette vanno imparate <b>sempre in quest'ordine</b>:
+<br><b>1. Base alcolica</b> (vodka, rum…) → <b>2. Coadiuvante alcolico</b> (triple sec, crema di banana, vermouth, vini aromatizzati) → <b>3. Coadiuvante analcolico</b> (succhi, pre-mix) → <b>4. Correttori</b> (sciroppi, succhi e bitter concentrati) → <b>5. Soft drink / sodati</b>, sempre <b>per ultimi</b> perché sono gassati.</div>
+
+<h4>Fase 1: disponi i drink sul bar top</h4>
+<div class="diagram">
+<svg viewBox="0 0 640 250" role="img" aria-label="Disposizione dei drink sul bar top secondo lo speed-rack">
+  <style>.bt{font-size:13px;font-weight:600}.bs{font-size:11.5px;fill:var(--muted)}</style>
+  <rect x="20" y="14" width="600" height="56" rx="8" fill="var(--accent)"/>
+  <g font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">
+    <text x="70" y="47">Tequila</text><text x="170" y="47">Triple Sec</text><text x="270" y="47">Gin</text><text x="370" y="47">Rum Añejo</text><text x="470" y="47">Rum Bianco</text><text x="570" y="47">Vodka</text>
+  </g>
+  <text x="320" y="92" text-anchor="middle" class="bs">speed-rack (tipo A), visto da te</text>
+  <path d="M600 110 H40" stroke="var(--ink)" stroke-width="2.5" marker-end="url(#ar)"/>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="var(--ink)"/></marker></defs>
+  <text x="320" y="130" text-anchor="middle" class="bt">ordine delle basi: da DESTRA a SINISTRA</text>
+  <g class="ill">
+    <path class="g" d="M548 160 L592 160 L587 228 L553 228Z"/><text x="570" y="246" text-anchor="middle" class="bt">Vodka</text>
+    <path class="g" d="M448 160 L492 160 L487 228 L453 228Z"/><text x="470" y="246" text-anchor="middle" class="bt">Rum bianco</text>
+    <path class="g" d="M248 160 L292 160 L287 228 L253 228Z"/><text x="270" y="246" text-anchor="middle" class="bt">Gin</text>
+    <path class="g" d="M48 160 L92 160 L87 228 L53 228Z"/><text x="70" y="246" text-anchor="middle" class="bt">Tequila</text>
+  </g>
+  <text x="320" y="150" text-anchor="middle" class="bs">i bicchieri o Boston sul bar top seguono lo stesso ordine</text>
+</svg>
+</div>
+<ul>
+  <li>L'unica cosa che <b>non cambia mai</b> è la posizione delle basi nello speed-rack: <b>vodka, rum bianco, gin, tequila, da destra a sinistra</b>.</li>
+  <li>Quindi il drink con la vodka va <b>più a destra</b>, quello con la tequila più a sinistra.</li>
+  <li>Se più drink hanno la <b>stessa base</b>, l'ordine lo decidono gli altri ingredienti: avvicina quelli che hanno <b>ingredienti in comune</b>.</li>
+</ul>
+
+<h4>Fase 2: prepara</h4>
+<ul>
+  <li>Segui l'<b>ordine di versata</b>: tutte le basi, poi tutti i coadiuvanti alcolici, poi gli analcolici, infine i correttori.</li>
+  <li>Le basi si versano seguendo lo speed-rack <b>da destra a sinistra</b>. Gli altri prodotti nell'ordine che preferisci.</li>
+  <li>Leggi la comanda <b>in orizzontale</b> (per gruppi di ingredienti), non drink per drink.</li>
+  <li><b>Usa SEMPRE tutte e due le mani insieme</b>, così il tempo si dimezza. Per esempio: con una mano finisci la tequila, con l'altra versi già il triple sec. Usi una mano sola solo per l'ultimo ingrediente rimasto.</li>
+  <li>Una volta iniziata una versata, versi quel prodotto <b>in tutti i drink che lo richiedono senza interrompere il flusso</b>, con le tecniche <b>slide</b> e <b>jump</b>. Solo dopo posi la bottiglia.</li>
+</ul>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li>Tutta l'organizzazione della postazione serve a essere <b>davvero produttivo</b> dietro al bancone: uno <b>speed working</b> "che nessuno è in grado di fare".</li><li>Userai il metodo <b>certificato GLOBAL BARTENDER</b>: è un <b>sistema scientifico diviso in 2 fasi</b>. Fase 1: disponi i drink sul bar top mettendo in relazione i loro ingredienti con le bottiglie dello speed-rack. Fase 2: li prepari.</li><li>La posizione delle basi nello speed-rack è "<b>l'unica costante a te nota, immutabile</b>" qualunque sia la comanda. In base a questa disponi <b>bicchieri e/o Boston</b>.</li><li>Gli ingredienti si versano per <b>insiemi</b>: primo insieme i distillati, secondo i liquori, e così via.</li><li>I <b>soft drink</b> sono anch'essi <b>coadiuvanti analcolici</b>, ma gassati: per questo vanno <b>per ultimi</b>.</li><li>Con queste regole e un'<b>ottima conoscenza delle ricette</b> farai sempre un rapidissimo speed working, anche nelle situazioni più complicate.</li></ul></details>
+<h3 id="quiz2">✍️ Quiz capitolo 2</h3>
+<div class="quiz">
+  <details><summary>1. Quali sono i 3 tempi di ogni versata?</summary><p>Punto, apro, chiudo.</p></details>
+  <details><summary>2. Che differenza c'è tra forehand e backhand?</summary><p>Nel forehand il pollice è rivolto verso l'alto, nel backhand verso il basso.</p></details>
+  <details><summary>3. Come si chiude correttamente una versata?</summary><p>Con un movimento secco del braccio, senza usare il polso, riportando la punta del metal pour esattamente al punto di partenza.</p></details>
+  <details><summary>4. V-pour e L-pour: con quali prese si fanno?</summary><p>V-pour: forehand destro + forehand sinistro. L-pour: backhand sinistro + forehand destro. Con due speed bottle si fa solo il V-pour.</p></details>
+  <details><summary>5. Quanto vale un conteggio col metal pour? E uno splash? E un dash?</summary><p>Un conteggio col metal pour = ¼ oz. Uno splash con lo store 'n pour = ½ oz. Un dash con lo squeezer = ⅛ oz.</p></details>
+  <details><summary>6. Devi versare 1 ½ oz: fino a che parola conti?</summary><p>Fino a "Six": Bubble, Two, Three, Four, Five, Six (6 × ¼ = 1 ½ oz).</p></details>
+  <details><summary>7. Perché si parte da "Bubble" e si dice "Sev" invece di "Seven"?</summary><p>"Bubble" ha due sillabe e compensa la bolla d'aria che all'inizio fa uscire meno liquido. "Seven" si accorcia in "Sev" perché tutte le parole devono durare lo stesso tempo.</p></details>
+  <details><summary>8. A che ritmo si conta? E quanto vale 1 oz in cl?</summary><p>A circa 157 bpm. 1 oz ≈ 3 cl (2,96 per l'esattezza).</p></details>
+  <details><summary>9. Cocktail con un solo alcolico: qual è la dose massima? E con più alcolici? E per un correttore?</summary><p>1 ½ oz con un solo alcolico. 2 oz in totale con più alcolici. ½ oz per un correttore.</p></details>
+  <details><summary>10. In una ricetta ci sono vodka e triple sec: quale va in dose maggiore?</summary><p>La vodka, perché è la base. La base va sempre in dose maggiore del coadiuvante alcolico.</p></details>
+  <details><summary>11. L'oliva del Martini è una decorazione complementare o supplementare?</summary><p>Complementare: sta a contatto con il drink e ne cambia il gusto. La crosta di sale del Margarita invece è supplementare.</p></details>
+  <details><summary>12. Long drink: quanto è il volume totale e che rapporto c'è tra alcolico e analcolico?</summary><p>5–6 oz in totale, sempre on the rocks. La parte analcolica è almeno il doppio di quella alcolica.</p></details>
+  <details><summary>13. Che differenza c'è tra Mix &amp; Pour e Shake &amp; Pour?</summary><p>Nel Mix &amp; Pour agiti senza ghiaccio e versi in un rock glass pieno di ghiaccio, così il drink non si annacqua. Nello Shake &amp; Pour shakeri con il ghiaccio e riversi tutto.</p></details>
+  <details><summary>14. Shake &amp; Strain: fino a dove riempi il Boston di ghiaccio e per quanto shakeri?</summary><p>Fino a ¾, per circa 10 secondi.</p></details>
+  <details><summary>15. Muddle: cosa pesti di base?</summary><p>½ lime e 2 Ts (table spoon) di zucchero di canna, nel rock glass.</p></details>
+  <details><summary>16. Blended: quanto ghiaccio metti per un Frozen e quanto per una Colada?</summary><p>Per un Frozen 1 paletta e ½, per una Colada 1 paletta scarsa. Alterni bassa e alta velocità ogni 4 secondi, per 10–15 secondi.</p></details>
+  <details><summary>17. Qual è l'ordine di versata del metodo Global?</summary><p>Basi alcoliche → coadiuvanti alcolici → coadiuvanti analcolici → correttori. I soft drink gassati vanno per ultimi.</p></details>
+  <details><summary>18. Ti ordinano un drink alla tequila e uno alla vodka: come li metti sul bar top?</summary><p>Vodka a destra, tequila a sinistra, perché le basi nello speed-rack vanno da destra a sinistra: vodka, rum bianco, gin, tequila.</p></details>
+</div>
+
+<!-- ================= CAPITOLO 3 ================= -->
+<h2 class="chap"><small>Capitolo 3 · pp. 75–97</small>Merceologia</h2>
+
+<h3 id="dist">3.1 Distillati e liquori</h3>
+<div class="two">
+  <div class="box"><h4>🥃 Distillato</h4><p style="margin:0">Si ottiene <b>distillando un mosto fermentato</b>, di solito senza aggiungere zucchero (o quasi), e deve conservare le caratteristiche della materia prima. Ha <b>almeno il 35% di alcol</b>, ma quasi sempre il minimo è <b>37,5%</b>.</p></div>
+  <div class="box"><h4>🍯 Liquore</h4><p style="margin:0">Ha <b>almeno il 15% di alcol</b> e <b>almeno 100 g di zucchero per litro</b>. Si fa unendo alcol di origine agricola ad aromi naturali e/o artificiali.</p></div>
+</div>
+
+<h4>Come funziona la distillazione</h4>
+<div class="key">Si sfrutta il fatto che l'<b>alcol bolle a una temperatura più bassa dell'acqua</b> (circa 78 °C contro 100 °C): l'alcol evapora prima e si raccoglie. Il liquido che si ottiene si chiama, in generale, <b>acquavite</b>.</div>
+<div class="two">
+  <div class="card ill">
+    <svg viewBox="0 0 220 150" style="height:150px">
+      <path class="cu" d="M30 130 Q20 80 60 70 Q100 80 90 130 Z"/>
+      <path class="cu" d="M48 70 Q60 40 72 70Z"/>
+      <path class="s" d="M60 44 Q60 20 110 22 L150 30" stroke-width="4" stroke="var(--copper)"/>
+      <rect class="g" x="150" y="28" width="40" height="70" rx="4"/>
+      <path class="s" d="M156 40 q24 6 0 12 q24 6 0 12 q24 6 0 12" stroke="var(--copper)"/>
+      <path class="s" d="M170 98 v14"/><path class="g" d="M160 112 h20 v20 h-20z"/>
+      <path d="M40 140 q10 -12 20 0 q10 -12 20 0" fill="none" stroke="#e06b5d" stroke-width="3"/>
+    </svg>
+    <h5>Alambicco discontinuo: Pot Still</h5><p>È il <b>più antico</b> e fa <b>una distillazione per ogni carico</b> di materia prima. Dopo ogni ciclo va svuotato, raffreddato e pulito prima di ricominciare.</p>
+  </div>
+  <div class="card ill">
+    <svg viewBox="0 0 220 150" style="height:150px">
+      <rect class="cu" x="40" y="10" width="34" height="130" rx="6"/>
+      <rect class="cu" x="110" y="10" width="34" height="130" rx="6"/>
+      <g stroke="var(--ink)" stroke-width="2" opacity=".5"><path d="M40 30h34M40 50h34M40 70h34M40 90h34M40 110h34M110 30h34M110 50h34M110 70h34M110 90h34M110 110h34"/></g>
+      <path class="s" d="M74 20 Q92 0 110 20" stroke-width="3"/>
+      <path class="s" d="M144 40 H180 V120" stroke-width="3"/>
+      <path class="g" d="M170 120 h20 v20 h-20z"/>
+      <path d="M10 125 H40" stroke="var(--ink)" stroke-width="3" marker-end="url(#ar)"/>
+    </svg>
+    <h5>Alambicco continuo: a colonna</h5><p>È stato inventato nella <b>seconda metà dell'800</b>. Distilla <b>grandi quantità senza mai interrompersi</b>. Quale dei due usare dipende dalla produzione e dalle regole (disciplinari) di ogni prodotto.</p>
+  </div>
+</div>
+<div class="key">🛢️ <b>Invecchiamento.</b> Dopo un breve riposo, nei prodotti che lo prevedono, il distillato va in <b>botte</b>, di solito di <b>rovere</b> (soprattutto per whisky e cognac). Lì prende aromi dal legno e dall'ambiente, ed è questo che lo rende unico.</div>
+
+<h3 id="ident">Le carte d'identità dei distillati</h3>
+<p style="color:var(--muted);font-size:14px">Una tabella riassuntiva da rileggere prima del corso:</p>
+<div class="tbl"><table>
+<tr><th>Distillato</th><th>Materia prima</th><th>Origine</th><th>Alambicco</th><th>Da ricordare</th></tr>
+<tr><td><b>Vodka</b></td><td>Cereali (soprattutto <b>segale</b>) o <b>patate</b></td><td>Polonia (contesa con la Russia)</td><td>Continuo, <b>almeno 3</b> distillazioni</td><td>Filtrata col <b>carbone attivo</b></td></tr>
+<tr><td><b>Rum</b></td><td><b>Melassa</b> (dalla canna da zucchero)</td><td>Caraibi</td><td>Continuo o discontinuo</td><td>Botti ex bourbon</td></tr>
+<tr><td><b>Rhum agricole</b></td><td><b>Succo fresco</b> di canna (<i>vesou</i>)</td><td>Ex colonie francesi</td><td></td><td>Martinica = primo <b>A.O.C.</b></td></tr>
+<tr><td><b>Gin</b></td><td>Alcol agricolo neutro + <b>botanicals</b></td><td>Olanda (<i>jenever</i>) → Inghilterra</td><td></td><td><b>Ginepro obbligatorio</b></td></tr>
+<tr><td><b>Tequila</b></td><td><b>Agave Azul</b> (almeno 51%)</td><td>Jalisco, Messico</td><td>Discontinuo, <b>doppia</b> distillazione</td><td>Il succo si chiama <i>agua miel</i></td></tr>
+<tr><td><b>Scotch Whisky</b></td><td><b>Orzo maltato</b></td><td>Scozia</td><td>Pot still in rame, <b>doppia</b> distillazione</td><td>Almeno <b>3 anni</b> in rovere</td></tr>
+<tr><td><b>Brandy</b></td><td><b>Vino</b> (vitigno più usato: trebbiano)</td><td>Italia e altri paesi</td><td>Continuo o discontinuo</td><td>Almeno <b>1 anno</b> in botte (Italia)</td></tr>
+<tr><td><b>Cognac</b></td><td><b>Vino bianco</b> della regione</td><td>Cognac, Charente (Francia)</td><td><b>Charentais</b>, doppia distillazione</td><td>Almeno <b>2 anni</b> in quercia francese</td></tr>
+</table></div>
+
+<!-- VODKA -->
+<h3 id="vodka">3.2 Vodka</h3>
+<p><b>Origine:</b> Polonia e Russia se ne contendono l'invenzione, ma i documenti più antichi danno ragione alla <b>Polonia</b>.</p>
+<div class="flow"><span><b>Cereali o patate</b></span><i>→</i><span>Fermentazione</span><i>→</i><span>Distillazione <b>almeno 3 volte</b></span><i>→</i><span>Filtraggio (<b>carbone attivo</b>)</span><i>→</i><span>Diluizione con acqua</span></div>
+<ul>
+  <li>Si fa con materie prime <b>ricche di amido e zuccheri</b>, che fermentano facilmente. Nell'Europa dell'Est il cereale più usato è la <b>segale</b>; nei periodi di crisi si usavano anche frumento, avena e patate.</li>
+  <li>La sua caratteristica principale è essere <b>pulita e trasparente</b>, cosa possibile solo dopo il perfezionamento dell'<b>alambicco continuo</b>.</li>
+  <li>Il numero di distillazioni dipende dal grado alcolico e dagli aromi che si vogliono ottenere.</li>
+  <li>Nel filtraggio si usa soprattutto il carbone attivo, ma esiste anche quello con la <b>polvere di diamante</b>!</li>
+  <li>Alla fine si diluisce con acqua <b>piovana, distillata o sorgiva</b>.</li>
+</ul>
+
+<!-- RUM -->
+<h3 id="rum">3.3 Rum</h3>
+<p><b>Origine:</b> è un distillato della <b>canna da zucchero</b> e nasce nei <b>Caraibi</b>, dove la canna si coltivava in grandi quantità.</p>
+<div class="flow"><span><b>Raccolta</b> della canna</span><i>→</i><span>Spremitura → succo cotto e centrifugato = <b>melassa</b></span><i>→</i><span><b>Fermentazione</b> (melassa + acqua calda + lieviti)</span><i>→</i><span><b>Distillazione</b> (continuo o discontinuo)</span><i>→</i><span><b>Invecchiamento</b> (botti ex bourbon)</span></div>
+<div class="tl">
+  <div class="bar"><div style="flex:1;background:#f3efe6">Bianco<br>fino a 1 anno</div><div style="flex:1.2;background:#f0c56a">Oro<br>+ caramello</div><div style="flex:2;background:#c98a3c">Invecchiato / Añejo<br>almeno 3 anni (fino a 30–40)</div><div style="flex:1.2;background:#5b3a22;color:#fff">Scuro / Dark<br>+ melassa</div></div>
+</div>
+<div class="grid">
+  <div class="card"><h5>Bianco / White / Blanco</h5><p>Chiaro, di solito <b>massimo 1 anno</b> di invecchiamento. Viene <b>filtrato e reso trasparente</b> per essere più facile da miscelare.</p></div>
+  <div class="card"><h5>Oro / Gold / Dorado</h5><p>Sta in botte più a lungo del bianco. Il colore però viene soprattutto dal <b>caramello aggiunto</b>, che lo rende più attraente da vendere.</p></div>
+  <div class="card"><h5>Invecchiato / Aged / Añejo</h5><p>Colore marrone, maturazione lunga: di solito <b>non meno di 3 anni</b>, e quelli pregiati arrivano a <b>30–40 anni</b>.</p></div>
+  <div class="card"><h5>Scuro / Dark</h5><p>Quasi nero, più corposo, con un <b>forte sapore di melassa</b>. Il colore viene dalla <b>melassa aggiunta</b> e dalle <b>botti carbonizzate</b>.</p></div>
+  <div class="card"><h5>Rhum agricole</h5><p>Viene dalle <b>ex colonie francesi</b>. Invece della melassa si fa fermentare il <b>succo fresco della canna (<i>vesou</i>)</b>. Il <b>Rhum de Martinique</b> è stato il primo rum con denominazione <b>A.O.C.</b>. Può essere <i>blanc</i> o <i>vieux</i>.</p></div>
+</div>
+
+<!-- GIN -->
+<h3 id="gin">3.4 Gin</h3>
+<p><b>Origine:</b> secondo la tradizione il suo antenato, il <b><i>jenever</i></b>, fu inventato nel <b>'600 da un farmacista olandese</b>. Alcuni manoscritti del <b>XVI secolo</b> però parlano già di una bevanda chiamata "genever". Il nome "gin" nasce in <b>Inghilterra</b>, dove veniva distillato un'altra volta. Si diffuse così tanto che fu tassato per frenare l'alcolismo.</p>
+<div class="flow"><span>Alcol agricolo <b>neutro</b></span><i>→</i><span>Macerazione con i <b>botanicals</b></span><i>→</i><span>Distillazione</span></div>
+<div class="key">🌿 <b>Botanicals</b>: spezie ed erbe. Le <b>bacche di ginepro sono obbligatorie</b>, poi ci sono coriandolo, radice di liquirizia, cardamomo e altre.</div>
+<div class="grid">
+  <div class="card"><h5>London Dry Gin</h5><p>Incolore e <b>secco</b>, con un forte <b>sentore di agrumi</b>. Dopo la distillazione <b>non si può aggiungere nulla</b>. È <b>il gin più usato in miscelazione</b>.</p></div>
+  <div class="card"><h5>Old Tom Gin</h5><p>Nato in Inghilterra. Incolore e <b>leggermente dolce</b>.</p></div>
+  <div class="card"><h5>Plymouth Gin</h5><p>Per molti anni l'<b>unico gin DOC</b>, prodotto nella città di porto da cui prende il nome. Il produttore ha poi <b>rinunciato alla denominazione</b> per tenere segreta la ricetta.</p></div>
+  <div class="card"><h5>Sloe Gin</h5><p><b>Non è un vero gin</b>, è un liquore: <b>prugnole</b> in infusione nel gin, più zucchero. Minimo <b>25%</b> di alcol.</p></div>
+</div>
+
+<!-- TEQUILA -->
+<h3 id="tequila">3.5 Tequila</h3>
+<p><b>Origine:</b> nel <b>1500</b> i conquistadores spagnoli trovarono in Messico il <b><i>pulque</i></b>, una bevanda di succo d'agave fermentato all'aria. Lo trovavano poco raffinato, così provarono a <b>distillarlo</b>. Nel villaggio di <b>Tequila</b>, nella zona di <b>Jalisco</b>, la qualità divenne tale da ottenere una <b>denominazione di origine controllata</b>.</p>
+<div class="flow"><span><b>Agave Azul</b> raccolta (quasi sempre a mano)</span><i>→</i><span>Tagliata e cotta in <b>forni a vapore</b></span><i>→</i><span>Spremuta = <b><i>agua miel</i></b></span><i>→</i><span>Fermentazione con lievito</span><i>→</i><span><b>Doppia</b> distillazione in alambicco discontinuo</span><i>→</i><span>Eventuale invecchiamento</span></div>
+<div class="key">⚖️ Per la legge messicana l'alcol da <b>Agave Azul</b> deve essere <b>almeno il 51%</b> del totale.</div>
+<div class="tl">
+  <div class="bar"><div style="flex:2;background:#f3efe6">Silver / Plata<br>meno di 2 mesi</div><div style="flex:10;background:#f0d58a">Reposado · da 2 a 12 mesi (i migliori 3–9)</div><div style="flex:4;background:#c98a3c">Añejo<br>almeno 12 mesi</div></div>
+  <div class="scale" style="position:relative;height:16px"><span style="position:absolute;left:0">0</span><span style="position:absolute;left:12.5%;transform:translateX(-50%)">2 mesi</span><span style="position:absolute;left:75%;transform:translateX(-50%)">12 mesi</span><span style="position:absolute;right:0">→</span></div>
+</div>
+<div class="grid">
+  <div class="card"><h5>Silver / Plata</h5><p>Incolore. È la tequila <b>più usata in miscelazione</b>. Invecchia <b>meno di 2 mesi</b>, in rovere o in contenitori inerti come l'acciaio.</p></div>
+  <div class="card"><h5>Gold / Joven</h5><p>Ha il colore dorato perché viene aggiunto <b>caramello</b>, per renderla più invitante.</p></div>
+  <div class="card"><h5>Reposado</h5><p>Affinata in tini o fusti di legno <b>da 2 a 12 mesi</b> (le marche migliori 3–9). Colore paglierino. È <b>la più venduta in Messico</b>.</p></div>
+  <div class="card"><h5>Añejo</h5><p>Invecchiata in barili di legno, spesso <b>ex bourbon</b>, per <b>almeno 12 mesi</b>.</p></div>
+</div>
+
+<!-- WHISKY -->
+<h3 id="whisky">3.6 Whisky</h3>
+<p><b>Origine:</b> distillare era un <b>segreto dei monasteri</b>. Verso la <b>fine del 1500</b> la pratica si diffuse in tutta la Scozia, così in fretta che nel <b>1679</b> il Parlamento scozzese vietò la distillazione per <b>salvare le scorte di cereali</b> per il cibo. L'industria crebbe tra alti e bassi, soprattutto a causa delle due guerre mondiali, e negli ultimi anni il consumo è aumentato molto.</p>
+<p style="font-size:14px;color:var(--muted)">🗺️ Le regioni della Scozia sulla cartina del libro sono: <b>Highlands, Lowlands, Speyside, Islay</b>, Coastal West e East Highlands, e l'isola di Skye.</p>
+
+<h4>Come si produce lo Scotch</h4>
+<div class="steps" style="grid-template-columns:repeat(auto-fill,minmax(170px,1fr))">
+  <div><b>1 · Maltaggio</b><span>L'orzo si bagna finché inizia a germinare, poi si tosta, a volte con un fuoco di <b>torba</b></span></div>
+  <div><b>2 · Mashing</b><span>Si macina in una farina grossolana e si mette in acqua calda: gli amidi passano nell'acqua</span></div>
+  <div><b>3 · Fermentazione</b><span>Si aggiunge il lievito: in 2–3 giorni diventa una <b>"birra" al 7–9%</b></span></div>
+  <div><b>4 · Distillazione</b><span><b>Doppia</b>, in <b>pot still di rame</b></span></div>
+  <div><b>5 · Invecchiamento</b><span><b>Almeno 3 anni in rovere</b>. Prima di allora si chiama "<i>new-make spirit</i>" (distillato nuovo)</span></div>
+</div>
+
+<h4>Categorie di Scotch</h4>
+<div class="two">
+  <div class="box"><h4>Single Malt</h4><p style="margin:0">Whisky di annate diverse ma <b>tutti della stessa distilleria</b>.</p></div>
+  <div class="box"><h4>Blended</h4><p style="margin:0">Miscela di whisky di <b>più distillerie</b>. Deve contenere <b>almeno un whisky di un cereale diverso dall'orzo</b> (spesso il grano).</p></div>
+</div>
+<div class="key">🔢 <b>L'età sull'etichetta</b> (es. "12 anni"), sia nel single malt che nel blended, è sempre quella del <b>whisky più giovane</b> della bottiglia.</div>
+
+<h4>Gli altri whisk(e)y</h4>
+<div class="grid">
+  <div class="card idc"><h5>Irish Whiskey 🇮🇪</h5><dl><dt>Materia</dt><dd>Orzo maltato e non maltato</dd><dt>Distillazione</dt><dd>Di solito tripla</dd><dt>Torba</dt><dd>Quasi assente</dd><dt>Botte</dt><dd>Almeno 3 anni</dd></dl></div>
+  <div class="card idc"><h5>Bourbon 🇺🇸</h5><dl><dt>Materia</dt><dd>Almeno 51% mais</dd><dt>Botte</dt><dd>Quercia nuova, tostata o carbonizzata (obbligatoria)</dd><dt>Regole</dt><dd>Molto rigide</dd></dl></div>
+  <div class="card idc"><h5>Tennessee 🇺🇸</h5><dl><dt>Come</dt><dd>Il bourbon, ma</dd><dt>In più</dt><dd>Filtrato su <b>carbone d'acero</b> prima della botte</dd></dl></div>
+  <div class="card idc"><h5>Rye 🇺🇸</h5><dl><dt>Materia</dt><dd>Almeno 51% segale</dd><dt>Botte</dt><dd>Almeno 2 anni</dd></dl></div>
+</div>
+<p style="font-size:14px;color:var(--muted)">✏️ Si scrive <b>whisky</b> per lo Scotch e <b>whiskey</b> per irlandesi e americani. Il libro dice che l'Irish usa "orzo maltato e orzo germinato", ma il malto è già orzo germinato: si intende <b>orzo maltato e non maltato</b>.</p>
+
+<!-- BRANDY + COGNAC -->
+<h3 id="brandy">3.7 Brandy</h3>
+<p><b>Origine:</b> l'Italia ha una lunga storia di brandy, che qui si chiama anche <b>acquavite di vino</b>. Nacque quando si produceva troppo vino e quello mediocre finiva distillato. Una delle prime aziende fu quella di <b>Giovanni Buton a Bologna</b>. Gli <b>olandesi</b>, grandi commercianti, dal <b>1600</b> lo esportarono in Francia, Spagna e Portogallo, e da lì si diffuse nel mondo.</p>
+<div class="flow"><span><b>Vino</b> (spesso <b>trebbiano</b>)</span><i>→</i><span>Alambicco continuo o discontinuo</span><i>→</i><span>Acquavite</span><i>→</i><span>Botte, <b>almeno 1 anno</b> in Italia</span><i>→</i><span>Caramello (colore) e zucchero (morbidezza)</span></div>
+<div class="key">🍷 <b>Da 10 litri di vino si ottiene circa 1 litro</b> di prodotto. Migliore è il vino, migliore è il distillato. Ma, come scherza il libro, se hai un Barolo del '77… bevilo e basta!</div>
+
+<h3>3.8 Cognac</h3>
+<p><b>Origine:</b> distillato di vino francese, prende il nome dalla città di <b>Cognac</b>, nella regione della <b>Charente</b>. Lì si coltivava la vite già dal <b>III secolo d.C.</b>, ma nel <b>1500</b> quel vino fu oscurato dal <b>Bordeaux</b>. I viticoltori allora lo trasformarono in distillato per i consumatori del Nord, ed ebbe un grande successo.</p>
+<div class="flow"><span>Uve raccolte in <b>autunno</b></span><i>→</i><span>Il mosto riposa circa 1 mese = vino bianco <b>acido e poco alcolico</b></span><i>→</i><span>1ª distillazione: <b><i>brouillis</i> (circa 30%)</b></span><i>→</i><span>2ª distillazione: <b><i>bonne chauffe</i> (fino a 70%)</b></span><i>→</i><span><b>Quercia francese, almeno 2 anni</b></span></div>
+<ul>
+  <li>È regolato dalla <b>legge francese</b>, che ammette solo alcune uve, le più pregiate.</li>
+  <li>Si distilla <b>due volte</b> nell'alambicco tipico della zona, lo <b><i>charentais</i></b>.</li>
+  <li>Non si può vendere prima di <b>2 anni</b> in botte. A volte si corregge il colore con il caramello.</li>
+</ul>
+<p style="font-size:14px;color:var(--muted)">⚠️ Le pagine <b>80, 84, 90, 96 e 98</b> non c'erano nella scansione. Se la <b>98</b> non è vuota (potrebbe avere le categorie del Cognac, tipo VS, VSOP, XO), mandamela.</p>
+
+<h3 id="quiz3">✍️ Quiz capitolo 3</h3>
+<div class="quiz">
+  <details><summary>1. Che differenza c'è tra un distillato e un liquore (gradi e zucchero)?</summary><p>Il distillato viene da un mosto fermentato distillato, senza zucchero aggiunto, e ha almeno il 35% di alcol (di solito 37,5%). Il liquore ha almeno il 15% di alcol e almeno 100 g di zucchero per litro.</p></details>
+  <details><summary>2. Su quale principio si basa la distillazione?</summary><p>L'alcol bolle a una temperatura più bassa dell'acqua, quindi evapora prima e si può separare. Il prodotto si chiama acquavite.</p></details>
+  <details><summary>3. Pot still e alambicco continuo: che differenza c'è?</summary><p>Il pot still (discontinuo) è il più antico e fa una distillazione per ogni carico, poi va svuotato e pulito. Il continuo, della seconda metà dell'800, distilla grandi quantità senza fermarsi.</p></details>
+  <details><summary>4. Vodka: con cosa si fa, quante volte si distilla e come si filtra?</summary><p>Con cereali (soprattutto segale) o patate. Si distilla almeno 3 volte e si filtra col carbone attivo.</p></details>
+  <details><summary>5. Che cos'è la melassa?</summary><p>È quello che resta dal succo della canna da zucchero dopo averlo cotto e centrifugato. È la materia prima del rum tradizionale.</p></details>
+  <details><summary>6. Da dove viene il colore del rum oro? E quello del rum scuro?</summary><p>Nel rum oro soprattutto dal caramello aggiunto. Nel rum scuro dalla melassa aggiunta e dalle botti carbonizzate.</p></details>
+  <details><summary>7. Che differenza c'è tra il rhum agricole e il rum tradizionale?</summary><p>L'agricole fa fermentare il succo fresco della canna (vesou) invece della melassa. Viene dalle ex colonie francesi, e il Rhum de Martinique è stato il primo con denominazione A.O.C.</p></details>
+  <details><summary>8. Qual è il botanical obbligatorio nel gin?</summary><p>Le bacche di ginepro.</p></details>
+  <details><summary>9. Qual è il gin più usato in miscelazione e cosa lo caratterizza?</summary><p>Il London Dry: secco, con sentore di agrumi, e dopo la distillazione non si può aggiungere nulla.</p></details>
+  <details><summary>10. Lo Sloe Gin è un gin?</summary><p>No, è un liquore: prugnole in infusione nel gin più zucchero, con almeno il 25% di alcol.</p></details>
+  <details><summary>11. Tequila: da quale pianta si fa, dove, e qual è la percentuale minima?</summary><p>Dall'Agave Azul, a Jalisco (Messico). L'alcol di Agave Azul deve essere almeno il 51%.</p></details>
+  <details><summary>12. Che cos'è l'agua miel?</summary><p>Il succo che si ottiene spremendo l'agave dopo averla cotta. Poi va a fermentare.</p></details>
+  <details><summary>13. Metti in ordine di invecchiamento: Añejo, Silver, Reposado.</summary><p>Silver (meno di 2 mesi) → Reposado (da 2 a 12 mesi) → Añejo (almeno 12 mesi).</p></details>
+  <details><summary>14. Quale tequila si usa di più in miscelazione? E quale si vende di più in Messico?</summary><p>In miscelazione la Silver/Plata. In Messico si vende di più la Reposado.</p></details>
+  <details><summary>15. Quali sono le 5 fasi di produzione dello Scotch?</summary><p>Maltaggio → mashing → fermentazione (una "birra" al 7–9%) → doppia distillazione in pot still di rame → almeno 3 anni in rovere.</p></details>
+  <details><summary>16. Single Malt e Blended: che differenza c'è? E cosa indica l'età sull'etichetta?</summary><p>Il Single Malt viene da una sola distilleria. Il Blended è fatto con whisky di più distillerie e contiene almeno un whisky di cereale diverso dall'orzo. L'età sull'etichetta è sempre quella del whisky più giovane.</p></details>
+  <details><summary>17. Bourbon, Tennessee e Rye: cosa li distingue?</summary><p>Bourbon: almeno 51% mais e botti di quercia nuove carbonizzate. Tennessee: come il bourbon, ma filtrato su carbone d'acero. Rye: almeno 51% segale e almeno 2 anni in botte.</p></details>
+  <details><summary>18. Brandy: qual è il vitigno più usato e quanti litri di vino servono per 1 litro?</summary><p>Il trebbiano. Servono circa 10 litri di vino per 1 litro di brandy.</p></details>
+  <details><summary>19. Cognac: come si chiamano le due distillazioni e che gradi raggiungono?</summary><p>Brouillis, circa 30%, e bonne chauffe, fino a circa 70%. Si fanno nell'alambicco charentais.</p></details>
+  <details><summary>20. Quanto deve invecchiare come minimo il Cognac? E il brandy italiano?</summary><p>Il Cognac almeno 2 anni in quercia francese. Il brandy italiano almeno 1 anno in botte.</p></details>
+</div>
+
+<!-- ================= CAPITOLO 4 ================= -->
+<h2 class="chap"><small>Capitolo 4 · pp. 99–115</small>Psicologia del cliente</h2>
+
+<h3 id="succ">4.1 Avere successo</h3>
+<div class="key">🎯 <b>Avere successo</b> non vuol dire essere famosi, guadagnare tanto o essere considerati bravi. Vuol dire <b>ottenere il risultato che vuoi tu</b>, cioè essere una persona capace di <b>far accadere le cose</b>. Per un bartender, il successo è <b>far vivere ogni sera un'esperienza indimenticabile ai clienti</b>.</div>
+<ul>
+  <li>Il successo <b>si allena ogni giorno</b>: senza allenamento i risultati dipendono dal caso. <b>Il successo è il frutto della preparazione.</b></li>
+  <li>Un professionista si distingue da un barman qualsiasi perché <b>prepara la serata prima</b>: anticipa tutto ciò di cui il cliente potrebbe avere bisogno, così quando serve è davvero pronto.</li>
+  <li>Se vedi il cliente solo come "mi chiede, gli do, mi paga", non fai la differenza. Devi <b>imparare a servire</b>: chi è servito bene inizia a cercare proprio te.</li>
+</ul>
+
+<div class="two">
+  <div class="box"><h4>🏠 Il trucco: "cliente" → "ospite"</h4><p style="margin:0">Pensa a quando inviti un amico a casa: pulisci, fai la spesa pensando ai suoi gusti, lo accogli bene, durante la serata controlli che stia bene e lo saluti un po' dispiaciuto. Lui se ne va con la voglia di tornare. Esempio del libro: noti che ha la gomma prima di bere il cocktail e <b>gli porgi un fazzoletto prima ancora che se ne accorga</b>.</p></div>
+  <div class="box"><h4>👂 La chiave è l'ascolto</h4><p style="margin:0">I clienti vengono per rilassarsi e scaricare la tensione della giornata. Diventa il loro "piccolo psicologo": non devi dire niente di importante, solo <b>lasciarli parlare fino alla fine</b>. Il segreto del professionista è <b>ascoltare e osservare</b>, e <b>risolvere i problemi</b> dei clienti.</p></div>
+</div>
+
+<h4>Vendere = creare una relazione di valore</h4>
+<p>Se soddisfi il bisogno del cliente, lui ti paga anche per <b>"finanziarti"</b>: vuole che tu sia ancora lì domani e tra un anno. Più capisci i suoi bisogni, più puoi migliorare la sua esperienza con due tecniche:</p>
+<div class="two">
+  <div class="card"><h5>⬆️ Up selling: vendita migliorativa</h5><p>Ti chiede un gin tonic → gli proponi un <b>gin di livello superiore</b>, per un gin tonic migliore di quello che beve altrove.</p></div>
+  <div class="card"><h5>➕ Cross selling: vendita integrativa</h5><p>Ti chiede un gin tonic → gli proponi <b>qualcosa da mangiare</b> che si abbina, per un'esperienza più completa.</p></div>
+</div>
+<p style="font-size:14px;color:var(--muted)">Più migliori la sua esperienza, più è disposto a pagare, e più diventi una risorsa fondamentale per il locale.</p>
+
+<h3 id="regole">4.2 Regole del buon bartender</h3>
+<div class="steps">
+  <div><b>Preparazione</b><span>Prepara tu le condizioni per il risultato, altrimenti finisci a fare ciò che ha preparato qualcun altro</span></div>
+  <div><b>Esecuzione</b><span>Fai il lavoro</span></div>
+  <div><b>Pulizia</b><span>Osserva cosa ha funzionato e togli ciò che non è servito, così la volta dopo parti da un livello superiore</span></div>
+</div>
+<div class="key">🔁 <b>Preparazione – Esecuzione – Pulizia = crescita.</b> E poi ci sono le <b>3 regole fondamentali</b>:</div>
+<div class="grid">
+  <div class="card"><h5>1 · Fare un buon drink</h5><p>Non vuol dire "un drink che piace a tutti", ma usare la <b>tecnica corretta</b> e gli <b>ingredienti giusti della ricetta</b>: il drink servito deve corrispondere a quello richiesto.</p></div>
+  <div class="card"><h5>2 · Farlo velocemente</h5><p>Il Global Bartending™ punta su organizzazione e standardizzazione per velocizzare = <b>vendere e incassare di più</b>. Ma veloce non significa meno pulito o preciso: un <b>BUON</b> drink veloce. Drink lasciati nel bicchiere e "spillate" sul bar top sono soldi persi.</p></div>
+  <div class="card"><h5>3 · Intrattenere il cliente</h5><p>Mai ignorare chi entra: un saluto e un sorriso ("Ciao! Come va?") lo fanno sentire a casa. Spesso si torna in un bar per <b>la persona</b> dietro il bancone, più che per l'arredamento o i prezzi.</p></div>
+</div>
+
+<h4>Come chiacchierare (senza guai)</h4>
+<ul>
+  <li><b>Evita politica, religione e calcio.</b> Su temi delicati fai solo commenti neutrali e non essere invadente.</li>
+  <li>Non sei tu il centro dell'attenzione: sei <b>uno specchio</b> per il cliente.</li>
+  <li><b>"Il cliente ha sempre ragione"</b> ha il suo perché. Una discussione accesa può far sì che (1) <b>non torni più</b>, o (2) <b>si vendichi facendo cattiva pubblicità</b> al locale. Accontentarlo col sorriso, anche se chiede cose strane, colpisce bene lui e chi gli sta intorno.</li>
+  <li>Fidelizzare sì, ma senza troppa confidenza: lo <b>shot offerto</b> va bene ogni tanto, ma non deve far pensare al cliente di poter non pagare. <b>Ogni goccia di alcol ha un costo</b> per il titolare.</li>
+</ul>
+
+<h4>🚫 Da evitare durante il servizio</h4>
+<div class="avoid">
+  <span>Fumare troppo spesso</span><span>Pause vicino al bar, in vista dei clienti</span><span>Masticare chewing-gum</span><span>Bere alcolici</span><span>Mangiare fuori dalle pause</span><span>Toccarsi / grattarsi</span><span>Abiti sporchi o non adatti</span><span>Posizioni di riposo</span><span>Dita dentro Boston o bicchieri</span><span>Giudicare scelte o opinioni del cliente</span><span>Favorire un cliente (amico, simpatico, attraente)</span><span>Toccare il ghiaccio con le mani</span><span>Litigare con colleghi o titolari davanti ai clienti</span><span>Cellulare fuori dalle pause</span><span>Ignorare il cliente appena servito</span><span>Prendere la mancia senza ringraziare</span>
+</div>
+<div class="key">🧻 <b>Il tovagliolino davanti al cliente appena arrivato</b> fa 3 cose: gli dice che <b>sarà il prossimo servito</b>, evita che gli <b>si geli la mano</b> col bicchiere, e gli dà qualcosa per <b>pulirsi</b>.</div>
+<p>Sono fondamentali l'attenzione all'<b>ambiente</b>, al <b>tuo aspetto</b> e a <b>ogni singolo drink</b>. Ma l'estetica non deve mai superare la sostanza: un ottimo drink presentato male perde fascino, e un drink mediocre resta mediocre anche se è bellissimo.</p>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li>Il successo "<b>non è gratis, non puoi rubarlo</b>": devi lavorare duro. Sei tu a dover <b>direzionare la tua vita</b> e usare tutto ciò che ti capita per arrivare alla meta. È sempre legato alla <b>qualità del lavoro</b> che hai fatto.</li><li>Quando impari davvero a servire qualcuno, quella persona <b>inizia a dipendere da te</b>, vuole te e chiede di te: diventi importante.</li><li>Il cliente ti paga per <b>ringraziarti</b> e soprattutto per <b>finanziarti</b>, perché vuole che tu sia lì domani, dopodomani e tra un anno.</li><li>Un cliente al bancone spesso cerca qualcuno con cui scambiare quattro chiacchiere: trovare questo "<b>partner</b>" conta molto per la <b>fidelizzazione</b>. A volte <b>una risata</b> è un motivo più forte per tornare di estetica, pulizia, ordine e prezzi.</li><li>Nelle <b>grandi città</b> è raro che un locale abbia un'offerta molto migliore degli altri: <b>accoglienza e disponibilità</b> del personale fanno la differenza. Il cliente spesso vuole <b>evadere dallo stress</b> quotidiano.</li><li>Tutto deve far sentire l'ospite <b>accolto e coccolato</b>: contano anche il modo in cui ti poni, l'<b>abbigliamento</b> e l'<b>eleganza dei movimenti</b>. Osservando e ascoltando otterrai divertimento, complimenti e <b>buone mance</b>.</li><li>Prepara il bar con lo stesso spirito con cui pulisci casa e fai la spesa per qualcuno di caro. Decora un cocktail come fosse un'<b>opera d'arte</b>: chi servi si sentirà un <b>privilegiato</b>.</li><li>Qualcuno apprezzerà colleghi meno meticolosi di te, ma la maggior parte delle persone non resterà indifferente alla dedizione di un professionista. <b>Il segreto di una carriera di successo è conquistare i clienti.</b></li></ul></details>
+<h3 id="flair">4.3 Flair</h3>
+<p><b>Flair</b> = letteralmente "stile": <b>l'abilità di fare cose ordinarie in modo fuori dal comune</b>, trasformando la preparazione in uno show.</p>
+<div class="two">
+  <div class="box"><h4>🍾 Working Flair</h4><p style="margin:0">Evoluzioni con bottiglie che contengono <b>più di 2 oz</b> di prodotto, anche piene.</p></div>
+  <div class="box"><h4>🎪 Exhibition Flair</h4><p style="margin:0">Bottiglie con <b>2 oz o meno</b> di prodotto.</p></div>
+</div>
+<h4>Le 3 linee guida</h4>
+<ol>
+  <li><b>Non per gloria personale</b>, ma per divertire il cliente. Controlla che lui e chi è in fila si stiano davvero divertendo, e non solo aspettando.</li>
+  <li><b>Il bar non è una palestra</b> (anche per sicurezza): è un palcoscenico per routine <b>affidabili</b>.</li>
+  <li><b>Non deve rallentare il lavoro</b> né far spillare liquidi sulla pedana o, peggio, oltre il bancone.</li>
+</ol>
+<div class="key">💡 Il consiglio del libro: il flair richiede ore di allenamento ogni giorno, talento e disciplina, e i locali che ci puntano sono pochi. Consideralo <b>più una passione o un hobby che una skill lavorativa</b>: meglio investire il tempo per crescere come bartender.</div>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li>Ogni oggetto del bar può entrare in una routine di flair. La divisione Working/Exhibition vale quando il flair si fa con i <b>prodotti alcolici</b>.</li><li>Spesso lo show diventa "un <b>fastidioso intermezzo</b>" di cui i clienti farebbero volentieri a meno.</li><li>Diventare Flair Bartender vuol dire allenarsi <b>ore ogni giorno</b> nel lancio di bottiglie e shaker: un percorso lungo, pieno di <b>sacrifici</b> e con <b>possibilità di carriera limitate</b>. Servono <b>disciplina ed enorme talento</b> per le gare internazionali.</li><li>Chi pratica il flair punta più a <b>gareggiare</b> che a lavorare dietro al bancone.</li></ul></details>
+<h3 id="colloquio">4.4 Intervista di lavoro</h3>
+<div class="key">💬 Chi cerca personale ha <b>un problema che non riesce a risolvere da solo</b>. Il messaggio da trasmettere è: <b>"Sono la persona giusta per te, so qual è il tuo problema e so risolverlo."</b></div>
+<ul>
+  <li>Se fai colpo, spesso ti chiedono una <b>serata di prova</b>. Se è piena: prepara cocktail a raffica e diverti tutti.</li>
+  <li>Se è <b>una serata vuota</b>, non restare fermo, o il titolare penserà che non porti vantaggi. Usa i tempi morti per <b>pulire il bar, la bottigliera</b> e, se proprio non c'è niente, i <b>banchi frigo</b>.</li>
+  <li><b>Non chiedere se queste cose sono gradite</b>: sembrerebbe che lo fai solo per fare bella figura. Deve passare l'idea che <b>sei sempre produttivo</b> e che lavori per aumentare il fatturato.</li>
+  <li>Nel colloquio <b>le parole contano quasi niente: contano i fatti.</b></li>
+</ul>
+
+<h4>📊 Il sondaggio su 2000 datori di lavoro</h4>
+<div class="two">
+  <div class="box">
+    <h4>L'impatto quando si conosce qualcuno</h4>
+    <div class="hb">
+      <span>Come ci vestiamo, muoviamo, camminiamo</span><i style="width:55%" data-v="55%"></i>
+      <span>Tono di voce, linguaggio, sicurezza</span><i style="width:38%" data-v="38%"></i>
+      <span>Ciò che diciamo</span><i style="width:7%" data-v="7%"></i>
+    </div>
+    <p style="margin:6px 0 0;font-size:13.5px">⏱️ Il <b>33%</b> dei datori sa se assumerà qualcuno <b>nei primi 90 secondi</b> di un colloquio di circa 40 minuti.</p>
+  </div>
+  <div class="box">
+    <h4>Errori non verbali più comuni</h4>
+    <div class="hb">
+      <span>Non guardare negli occhi</span><i style="width:67%" data-v="67%"></i>
+      <span>Non sapere nulla dell'azienda</span><i style="width:47%" data-v="47%"></i>
+      <span>Non sorridere</span><i style="width:38%" data-v="38%"></i>
+      <span>Postura sbagliata</span><i style="width:33%" data-v="33%"></i>
+      <span>Agitarsi troppo</span><i style="width:33%" data-v="33%"></i>
+      <span>Stretta di mano debole</span><i style="width:26%" data-v="26%"></i>
+      <span>Braccia incrociate</span><i style="width:21%" data-v="21%"></i>
+      <span>Toccarsi capelli o viso</span><i style="width:21%" data-v="21%"></i>
+      <span>Gesticolare</span><i style="width:9%" data-v="9%"></i>
+    </div>
+  </div>
+</div>
+<p style="font-size:14px">👔 <b>Abbigliamento:</b> il <b>70%</b> dei datori non vuole dipendenti troppo alla moda, e per il <b>65%</b> il modo di vestire può decidere tra due candidati simili. Meglio <b>evitare colori troppo accesi</b>.</p>
+
+<div class="box" style="text-align:center"><b>🎓 Conclusione del Manuale</b><br><span style="color:var(--muted);font-size:14px">Finito il Manuale, il prossimo passo è lo studio delle ricette. Il libro ricorda anche l'agenzia interna <b>Bartender Job</b> e che puoi allenarti in Accademia ogni volta che vuoi.</span></div>
+
+<details class="book" open><summary>📌 Dettagli dal libro</summary><ul><li>L'intervista di lavoro è il momento in cui "<b>TUTTI vanno in crisi</b>". Non basta essere professionisti: è decisivo <b>come ti proponi</b> al tuo potenziale "capo".</li><li>Nella serata di prova piena: prepara cocktail "<b>come non ci fosse un domani</b>". In una serata vuota, fai pulizie anche "in casi di <b>totale morte cosmica</b>" (banchi frigo).</li><li>Il colloquio dura in media circa <b>40 minuti</b>, ma un terzo dei datori decide nei primi 90 secondi.</li><li>La conclusione del Manuale è firmata da <b>Francesco Forleo</b>, Responsabile Didattico di Mixology Academy: "<b>Buon lavoro, Bartender!</b>"</li></ul></details>
+<h3 id="quiz4">✍️ Quiz capitolo 4</h3>
+<div class="quiz">
+  <details><summary>1. Secondo il libro, cosa significa "avere successo" per un bartender?</summary><p>Ottenere il risultato che vuoi, facendo accadere le cose. Per un bartender: far vivere ogni sera un'esperienza indimenticabile ai clienti. Il successo è il frutto della preparazione.</p></details>
+  <details><summary>2. Cosa distingue un professionista da un barman qualsiasi?</summary><p>La capacità di preparare la serata prima, anticipando le esigenze del cliente per essere pronto quando serve.</p></details>
+  <details><summary>3. Quale "giochino mentale" suggerisce il libro?</summary><p>Sostituire la parola "cliente" con "ospite", e trattarlo come un amico invitato a casa.</p></details>
+  <details><summary>4. Qual è la chiave del rapporto con il cliente?</summary><p>L'ascolto (e l'osservazione): lasciarlo parlare fino alla fine e risolvergli i problemi.</p></details>
+  <details><summary>5. Differenza tra up selling e cross selling, con l'esempio del gin tonic.</summary><p>Up selling (migliorativa): proporre un gin di livello superiore. Cross selling (integrativa): proporre qualcosa da mangiare da abbinare.</p></details>
+  <details><summary>6. Qual è la triade per crescere?</summary><p>Preparazione – Esecuzione – Pulizia. La pulizia è osservare cosa ha funzionato ed eliminare ciò che non è servito.</p></details>
+  <details><summary>7. Quali sono le 3 regole fondamentali del bartender?</summary><p>1) Fare un buon drink; 2) fare un buon drink velocemente; 3) intrattenere il cliente.</p></details>
+  <details><summary>8. Cosa significa davvero "fare un buon drink"?</summary><p>Usare la tecnica di preparazione corretta e gli ingredienti giusti della ricetta, in modo che il drink corrisponda a quello richiesto (non "piacere a tutti").</p></details>
+  <details><summary>9. Quali argomenti evitare nelle chiacchiere al bancone?</summary><p>Politica, religione e calcio. Sui temi delicati solo commenti neutrali.</p></details>
+  <details><summary>10. Quali sono le 2 conseguenze di una discussione accesa con un cliente?</summary><p>1) Potrebbe non tornare più; 2) potrebbe vendicarsi facendo cattiva pubblicità al locale.</p></details>
+  <details><summary>11. Perché lo shot offerto va usato con moderazione?</summary><p>Perché il cliente non deve pensare di poter non pagare, e ogni goccia di alcol ha un costo per il titolare.</p></details>
+  <details><summary>12. Elenca almeno 6 comportamenti da evitare durante il servizio.</summary><p>Fumare spesso, pause in vista, chewing-gum, bere alcolici, mangiare fuori pausa, toccarsi, abiti sporchi, posizioni di riposo, dita nei bicchieri, giudicare il cliente, favoritismi, toccare il ghiaccio con le mani, litigare davanti ai clienti, cellulare, ignorare chi è appena servito, non ringraziare per la mancia.</p></details>
+  <details><summary>13. A cosa servono i tovagliolini messi davanti al cliente appena arrivato?</summary><p>A fargli capire che sarà il prossimo servito, a non fargli gelare la mano e a dargli qualcosa per pulirsi.</p></details>
+  <details><summary>14. Cos'è il flair? Differenza tra Working ed Exhibition Flair?</summary><p>L'abilità di fare cose ordinarie in modo fuori dal comune. Working: bottiglie con più di 2 oz di prodotto. Exhibition: 2 oz o meno.</p></details>
+  <details><summary>15. Quali sono le 3 linee guida del flair?</summary><p>1) Non per gloria personale ma per divertire il cliente; 2) il bar non è una palestra ma un palcoscenico per routine affidabili; 3) non deve rallentare il lavoro né far spillare liquidi.</p></details>
+  <details><summary>16. Che messaggio devi trasmettere al colloquio?</summary><p>"Sono la persona giusta per te, so qual è il tuo problema e sono capace di risolverlo."</p></details>
+  <details><summary>17. Serata di prova vuota: cosa fai? E cosa non devi fare?</summary><p>Usare i tempi morti per pulire bar, bottigliera e banchi frigo. Non chiedere se queste cose sono gradite: devi sembrare sempre produttivo, non in cerca di bella figura.</p></details>
+  <details><summary>18. Secondo l'infografica, quanto pesano parole, voce e aspetto nel primo impatto?</summary><p>Parole 7%, tono di voce 38%, come ci vestiamo e muoviamo 55%.</p></details>
+  <details><summary>19. Qual è l'errore non verbale più comune al colloquio?</summary><p>Non guardare negli occhi l'interlocutore (67%). Segue non sapere nulla dell'azienda (47%).</p></details>
+  <details><summary>20. In quanto tempo un terzo dei datori decide se assumerti?</summary><p>Nei primi 90 secondi (33% dei datori, su un colloquio di circa 40 minuti).</p></details>
+</div>
+
+<div class="next">🎉 <b>Manuale del Professional Bartender completato!</b><br>📖 <b>Ricettario</b> trascritto: <a href="ricettario.html">aprilo qui</a> e segui il piano fino al 10 gennaio.<br>⏭️ Dopo: <b>Il Barman – Guida al lavoro e alla carriera</b> (lettura leggera)</div>
+
+</div>
+</body>
+</html>

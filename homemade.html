@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Made Mixology</title>
+<meta name="claude:search" content="Raccolta di preparazioni home made per il bar: sciroppi, cordial, oleo saccarum, shrub, infusioni, bitter e tecniche di mixology molecolare come sferificazione, fat washing e chiarificazione. Ogni scheda ha dosi moltiplicabili, procedimento e consigli.">
+<style>
+:root{
+  --bg:#faf7f2; --card:#ffffff; --ink:#1f1d1a; --muted:#6b655c; --line:#e6dfd3;
+  --accent:#d9822b; --accent-soft:#fbeedf; --ok:#2f7d4f; --ok-soft:#e3f2e8; --warn:#b3261e; --warn-soft:#fbe9e7;
+  --vin:#8a5a2b; --vin-soft:#f4e9dc; --mol:#2f6fb3; --mol-soft:#e4eef9;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#161513; --card:#201f1c; --ink:#f1ece4; --muted:#a8a095; --line:#36332e;
+    --accent:#f0a050; --accent-soft:#3a2a18; --ok:#6cc58f; --ok-soft:#1d3326; --warn:#f2867c; --warn-soft:#3b1f1c;
+    --vin:#d6a46f; --vin-soft:#33281c; --mol:#7fb2ea; --mol-soft:#1b2a3a;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:24px 16px 80px}
+a{color:var(--accent)}
+header.top{border-bottom:2px solid var(--accent);padding-bottom:14px;margin-bottom:16px}
+header.top h1{margin:0;font-size:28px}
+header.top p{margin:4px 0 0;color:var(--muted)}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.links a{font-size:14px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--ink)}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:16px;overflow-x:auto;white-space:nowrap}
+nav.toc a{font-size:14px;color:var(--muted);text-decoration:none;padding:4px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+nav.toc .mult{margin-left:auto;display:flex;align-items:center;gap:4px;font-size:13px;color:var(--muted)}
+nav.toc .mult button{font:inherit;font-size:13px;padding:3px 9px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+nav.toc .mult button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+h2{font-size:23px;margin:34px 0 6px}
+h2 small{display:block;font-size:13px;color:var(--muted);font-weight:500;letter-spacing:1px;text-transform:uppercase}
+h3{font-size:18px;margin:24px 0 8px;padding-left:10px;border-left:4px solid var(--accent)}
+.key{background:var(--accent-soft);border-radius:12px;padding:14px 18px;margin:14px 0}
+.key b{color:var(--accent)}
+.two{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+@media (max-width:700px){.two{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.box h4{margin:2px 0 6px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
+.prep{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:60px}
+.prep.V{--c:var(--vin);--cs:var(--vin-soft)} .prep.M{--c:var(--mol);--cs:var(--mol-soft)}
+.prep h4{margin:0;font-size:18px}
+.prep .tag{font-size:12px;font-weight:700;color:var(--c);letter-spacing:.5px;text-transform:uppercase}
+.prep .what{font-size:14.5px;color:var(--muted);margin:0}
+.prep table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--cs);border-radius:10px;overflow:hidden}
+.prep td{padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.prep td.q{font-weight:700;white-space:nowrap;width:1%;color:var(--c)}
+.prep tr:last-child td{border-bottom:0}
+.prep .sub{font-weight:700;font-size:13px;color:var(--c);padding-top:10px;background:transparent}
+.prep ol{margin:0;padding-left:20px;font-size:14.5px}
+.prep .use{font-size:13.5px;border-top:1px dashed var(--line);padding-top:8px}
+.prep .use b{color:var(--c)}
+.prep .tip{font-size:13.5px;background:var(--accent-soft);border-radius:8px;padding:6px 10px}
+.nums{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.nums div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px}
+.nums div b{display:block;font-size:20px;color:var(--accent)}
+.gas{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+@media (max-width:700px){.gas{grid-template-columns:1fr}}
+.quiz details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+.quiz summary{cursor:pointer;font-weight:600}
+.quiz details p{margin:8px 0 0;color:var(--ok)}
+.next{margin-top:40px;padding:16px;border-radius:12px;border:1px solid var(--line);color:var(--muted);text-align:center}
+.note{font-size:13.5px;color:var(--muted)}
+</style>
+<meta name="theme-color" content="#d9822b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+.sitebar{background:#1f1d1a;color:#fff;font:14px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.sitebar .in{max-width:1080px;margin:0 auto;display:flex;gap:4px;align-items:center;padding:8px 12px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.sitebar .in::-webkit-scrollbar{display:none}
+.sitebar a{color:#f1ece4;text-decoration:none;padding:6px 11px;border-radius:99px}
+.sitebar a:hover{background:#36332e}
+.sitebar a.on{background:#d9822b;color:#fff}
+.sitebar a.home{font-weight:800;margin-right:6px}
+@media print{.sitebar{display:none}}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="in"><a class="home" href="index.html">🍸 Mixology Studio</a><a href="appunti.html">📒 Appunti</a><a href="ricettario.html">📖 Ricettario</a><a href="homemade.html" class="on">🏠 Home Made</a><a href="esami.html">🎓 Esami</a></div></div>
+<div class="wrap">
+<header class="top">
+  <h1>🏠 Home Made</h1>
+  <p>Le preparazioni fatte in casa del Ricettario del Global Bartender (Vintage pp. 85–89 · Molecolare pp. 91–95), con dosi, spiegazioni e trucchi per ricordarle.</p>
+  <div class="links">
+    <a href="appunti.html">📒 Appunti</a>
+    <a href="ricettario.html">📖 Ricettario</a>
+    <a href="esami.html">🎓 Esami</a>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#intro">Cos'è</a>
+  <a href="#vintage">🟤 Vintage</a>
+  <a href="#molecolare">🔵 Molecolare</a>
+  <a href="#numeri">🔢 Numeri chiave</a>
+  <a href="#ripasso">✍️ Ripasso</a>
+  <span class="mult">Dosi ×
+    <button data-m="0.5">½</button><button data-m="1" class="on">1</button><button data-m="2">2</button><button data-m="5">5</button>
+  </span>
+</nav>
+
+<h2 id="intro"><small>Introduzione</small>Perché fare le preparazioni in casa</h2>
+<div class="key">Le preparazioni <b>home made</b> sono gli ingredienti che il bartender si prepara da solo invece di comprarli: sciroppi, cordial, infusioni, bitter, ma anche sfere, gelatine, arie e spume. Servono a <b>controllare la qualità</b>, a creare <b>gusti unici</b> e a lavorare con <b>prodotti freschi</b>. È il lavoro tipico del <b>Bar Chef</b>, che unisce il Vintage alla <b>molecular mixology</b>.</div>
+<div class="two">
+  <div class="box" style="border-left:6px solid var(--vin)"><h4>🟤 Home Made Vintage</h4>Tecniche <b>antiche</b> di conservazione ed estrazione degli aromi: zucchero, aceto, alcol, miele. Si fanno con strumenti semplici: <b>contenitori ermetici, garza, pentolino, frigo</b>.</div>
+  <div class="box" style="border-left:6px solid var(--mol)"><h4>🔵 Home Made Molecolare</h4>Tecniche <b>moderne</b> che cambiano la <b>consistenza</b> del drink: sfere, gel, perle, arie, spume, gassatura. Servono <b>bilancino di precisione</b> (si pesa al decimo di grammo), <b>sifone</b> e additivi come alginato, agar agar, lecitina.</div>
+</div>
+<p class="note">📖 <b>Dosi, rapporti e tempi</b> sono quelli del Ricettario. Le spiegazioni ("cos'è"), i trucchi 🧠 e alcuni passaggi pratici li ho aggiunti io: per le preparazioni molecolari il libro dà quasi solo le dosi, quindi i procedimenti verificali in aula.</p>
+<p class="note">🧮 Con i pulsanti <b>Dosi ×</b> in alto moltiplichi le quantità in grammi e millilitri, per esempio per preparare una bottiglia intera. I rapporti (1:1, 70/30…) restano uguali.</p>
+
+<h2 id="vintage"><small>Ricettario pp. 85–89</small>🟤 Home Made Vintage</h2>
+<div class="grid" id="gV"></div>
+
+<h2 id="molecolare"><small>Ricettario pp. 91–95</small>🔵 Home Made Molecolare</h2>
+<div class="gas">
+  <div class="box" style="border-left:6px solid var(--mol)"><h4>🫧 CO₂ (anidride carbonica)</h4>Dà le <b>bollicine</b>: si usa per la <b>soda aromatizzata</b> e il <b>cocktail carbonato</b>. 2 bombolette nel sifone.</div>
+  <div class="box" style="border-left:6px solid var(--mol)"><h4>☁️ N₂O (protossido di azoto)</h4>Non frizza: spinge il liquido dentro il solido o lo monta. Si usa per la <b>rapid infusion</b> (2 bombolette) e per le <b>spume</b>.</div>
+</div>
+<div class="grid" id="gM" style="margin-top:14px"></div>
+
+<h2 id="numeri"><small>Da sapere a memoria</small>🔢 I numeri chiave</h2>
+<div class="nums" id="nums"></div>
+
+<h2 id="ripasso"><small>Autoverifica</small>✍️ Ripasso Home Made</h2>
+<p class="note">Rispondi a voce, poi apri la risposta. Per le simulazioni d'esame complete vai alla pagina <a href="esami.html">🎓 Esami</a>.</p>
+<div class="quiz" id="quiz"></div>
+
+<div class="next">🏠 Home Made completato. Torna al <a href="ricettario.html">📖 Ricettario</a> o mettiti alla prova con gli <a href="esami.html">🎓 Esami</a>.</div>
+</div>
+
+<script>
+const P = [
+// ---------------- VINTAGE ----------------
+{id:"oleo",s:"V",n:"Oleo Saccarum",
+ what:"Letteralmente \"zucchero oleoso\". Lo zucchero, pestato con le bucce degli agrumi, ne estrae gli <b>oli essenziali</b> e diventa uno sciroppo profumato. È la base storica di <b>punch e cordial</b>.",
+ ing:[["sub","Zucchero per la buccia completa di 1 agrume"],[[15,30],"g","Lime"],[[30,50],"g","Limone"],[[30,60],"g","Arancia"],[[35,60],"g","Pompelmo"]],
+ steps:["Metti bucce e zucchero in un <b>contenitore ermetico</b>","<b>Pesta</b> per far uscire gli oli","Lascia <b>24 ore in frigo</b>"],
+ tip:"Più l'agrume è grande, più zucchero serve: lime &lt; limone &lt; arancia &lt; pompelmo.",
+ use:"Base del <b>Cordial metodo antico</b> e dei Punch."},
+{id:"cordial",s:"V",n:"Cordial · metodo antico",
+ what:"Un <b>cordial</b> è uno sciroppo di agrumi dolce-acido, concentrato. Il metodo antico parte dall'oleo saccarum.",
+ ing:[[167,"g","Oleo saccarum di lime"],[100,"ml","Succo di lime"]],
+ steps:["<b>Sciogli</b> l'oleo saccarum nel succo di lime","<b>Filtra</b> le bucce"],
+ use:"<b>Lime Cordial</b>: Gimlet, Suffering Bastard."},
+{id:"cordial2",s:"V",n:"Cordial · metodo moderno",
+ what:"Versione moderna e stabile: l'acidità viene dagli <b>acidi in polvere</b> (citrico e tartarico) invece che solo dal succo.",
+ ing:[[600,"ml","Acqua aromatizzata e/o succo"],[250,"g","Zucchero"],[15,"g","Spezia (opzionale)"],[7,"g","Acido citrico"],[2.5,"g","Acido tartarico"]],
+ steps:["Sciogli zucchero e acidi nel liquido","Aggiungi la spezia se vuoi, poi filtra"],
+ tip:"Ricorda la scala: 600 · 250 · 15 · 7 · 2,5."},
+{id:"sciroppo",s:"V",n:"Sciroppo di zucchero",
+ what:"Lo sciroppo semplice che usi in decine di ricette (Sour, Daiquiri, Collins, Fizz…). È zucchero sciolto in acqua calda.",
+ ing:[[1.67,"kg","Zucchero"],[1,"l","Acqua calda"],["sub","Oppure, più denso"],[2,"kg","Zucchero"],[1,"l","Acqua calda"]],
+ steps:["Sciogli lo zucchero nell'acqua calda","Fai raffreddare e conserva in frigo"],
+ tip:"Il <b>numero magico 167</b>: 1,67 kg per litro = <b>167 g ogni 100 ml</b>, la stessa proporzione degli sciroppi aromatizzati e del cordial antico.",
+ use:"Il correttore più usato del Ricettario."},
+{id:"sciroppi",s:"V",n:"Sciroppi aromatizzati",
+ what:"Sciroppi al gusto di frutta, spezie o cereali. La regola è sempre la stessa: prepari un <b>liquido aromatizzato</b> e poi aggiungi <b>167 g di zucchero ogni 100 ml</b>. Cambia solo come estrai l'aroma.",
+ ing:[[167,"g","Zucchero"],[100,"ml","Liquido aromatizzato"]],
+ steps:["<b>Frutta fresca</b>: passala all'estrattore o alla centrifuga, poi aggiungi lo zucchero",
+        "<b>Prodotto macinato (farina)</b>: a bagno almeno <b>30'</b> in rapporto <b>1:3</b> (50 g in 150 ml), filtra con la garza, poi zucchero",
+        "<b>Spezia secca, foglie o fiori</b>: porta l'acqua a bollore, <b>spegni</b>, metti in infusione, raffredda, filtra, zucchero",
+        "<b>Spezia secca, cortecce o radici</b>: parti da <b>acqua fredda</b>, porta a ebollizione, <b>bolli 15'</b>, raffredda, filtra, zucchero"],
+ tip:"Le parti delicate (foglie, fiori) non bollono mai: si spegne il fuoco. Quelle dure (cortecce, radici) bollono 15 minuti.",
+ use:"Sciroppo di lamponi (Clover Club), di passion fruit (Hurricane), alla vaniglia (Pornstar Martini), alla mela (Apple Martini), ai fiori di sambuco (Hugo)."},
+{id:"honey",s:"V",n:"Honey Mix",
+ what:"Il miele puro è troppo denso per sciogliersi nel drink freddo: si diluisce con acqua calda.",
+ ing:[["r","70%","Miele"],["r","30%","Acqua calda (poi far raffreddare)"]],
+ steps:["Mescola miele e acqua calda","Lascia raffreddare","Puoi usare anche <b>acqua aromatizzata</b>"],
+ use:"Canchanchara, Bee's Knees, Penicillin, Honey Bee, Navy Grog, Vampiro."},
+{id:"shrub",s:"V",n:"Shrub",
+ what:"Antico metodo per conservare la frutta con <b>zucchero e aceto</b>. Dà un gusto dolce-acido molto fresco.",
+ ing:[["sub","1) Frutta + zucchero + parte acida (aceto o agrume), mescolati a caldo e filtrati"],["r","1:1:1","Arcaico: 100 g frutta · 100 g zucchero · 100 g aceto"],["r","2:1:1","Moderno: 200 g frutta · 100 g zucchero · 100 g aceto"],["sub","2) Con la marmellata"],["r","4:1","200 g marmellata · 50 g aceto"]],
+ steps:["Mescola gli ingredienti a caldo","Filtra"],
+ tip:"Arcaico = tutto uguale (1:1:1). Moderno = <b>doppia frutta</b> (2:1:1). Marmellata = 4 a 1."},
+{id:"salina",s:"V",n:"Soluzione salina",
+ what:"Una goccia di sale <b>esalta i sapori</b> e smorza l'amaro, come in cucina.",
+ ing:[[100,"ml","Acqua"],[10,"g","Sale"]],
+ steps:["Sciogli il sale nell'acqua (soluzione al 10%)"],
+ use:"Si usa a <b>gocce (drop)</b>, per esempio 2–5 drop nel cocktail carbonato."},
+{id:"salearom",s:"V",n:"Sale o zucchero aromatizzato",
+ what:"Per le <b>bordature</b> (crustas) dei bicchieri, cioè le decorazioni <b>supplementari</b>.",
+ ing:[["r","1:2 o 1:3","Spezia essiccata tritata : sale o zucchero"]],
+ steps:["Trita la spezia essiccata","Mescolala con il sale o lo zucchero"]},
+{id:"macerazioni",s:"V",n:"Macerazioni in alcol",
+ what:"L'alcol estrae gli aromi da frutta, spezie e fiori. Più la materia è delicata, <b>più basso è il grado</b> e più breve il tempo.",
+ ing:[["r","96% · 3–5 gg","Agrumi"],["r","96% · 3–5 gg","Frutta fresca"],["r","40–80% · 7–10 gg","Bacche, radici, cortecce, foglie e semi"],["r","30–40% · 2–3 gg","Fiori"]],
+ steps:["Metti la materia prima nell'alcol al grado indicato","Lascia macerare per i giorni indicati, poi filtra"],
+ tip:"Fiori = i più delicati: grado più basso (30–40%) e solo 2–3 giorni. Le parti dure (radici, cortecce) stanno più a lungo: 7–10 giorni."},
+{id:"tinture",s:"V",n:"Tinture",
+ what:"Infusioni alcoliche <b>molto concentrate</b> di una sola spezia, da usare a gocce.",
+ ing:[[20,"g","Spezia secca (10 g se molto voluminosa)"],[100,"g","Alcol"]],
+ steps:["Metti la spezia nell'alcol","Conserva <b>al riparo dalla luce</b> fino a <b>3 mesi</b>"]},
+{id:"bitter",s:"V",n:"Bitter",
+ what:"Il bitter si costruisce unendo due infusioni alcoliche: una che dà il <b>profumo</b> e una che dà l'<b>amaro</b>.",
+ ing:[["r","70%","Infusione alcolica aromatica"],["r","30%","Infusione alcolica amara"]],
+ steps:["Prepara le due infusioni separatamente","Uniscile nelle proporzioni 70/30"],
+ tip:"70/30 come l'Honey Mix: lì 70 miele e 30 acqua, qui 70 aromatico e 30 amaro."},
+{id:"aromatizzazione",s:"V",n:"Aromatizzazione di un prodotto alcolico",
+ what:"Per dare un aroma nuovo a un distillato o a un liquore già pronto (es. gin al rosmarino).",
+ ing:[[25,"g","Spezie"],[500,"ml","Distillato o liquore"]],
+ steps:["Metti le spezie nel prodotto alcolico","Lascia in infusione, assaggia, filtra"]},
+{id:"falernum",s:"V",n:"Falernum",
+ what:"Liquore-sciroppo speziato dei <b>Caraibi</b>, tipico dei drink <b>Tiki</b>: lime, mandorla, chiodi di garofano e zenzero.",
+ ing:[["n","5","Bucce di lime"],[20,"g","Farina di mandorle"],["n","20","Chiodi di garofano tritati"],[80,"g","Zenzero"],[200,"ml","Rum Mix"],[[100,200],"ml","Zucchero liquido"]],
+ steps:["<b>Pesta</b> tutto insieme","<b>24 ore in frigo</b>","<b>Filtra con la garza</b>","Diluisci con sciroppo a piacere"],
+ tip:"Ricordalo come \"5 lime, 20 mandorle, 20 chiodi, 80 zenzero, 200 rum\"."},
+// ---------------- MOLECOLARE ----------------
+{id:"sferi",s:"M",n:"Sferificazione base",
+ what:"Crea sfere con una <b>pellicola di gel</b> e il cuore liquido. L'<b>alginato di sodio</b> (dalle alghe) gelifica quando incontra il <b>calcio</b>: lo metti nel prodotto e fai cadere le gocce nel <b>bagno calcico</b>.",
+ ing:[["sub","Pre-mix"],[100,"ml","Prodotto"],[0.5,"g","Alginato di sodio (aggiunto 0,1 g alla volta)"],["sub","Bagno calcico"],[500,"ml","Acqua"],[3,"g","Cloruro di calcio"]],
+ steps:["Aggiungi l'alginato al prodotto <b>0,1 g alla volta</b>","Lascia <b>2 ore in frigo</b>","Fai cadere le gocce nel bagno calcico"],
+ tip:"Base: alginato nel <b>prodotto</b>, calcio nel <b>bagno</b>."},
+{id:"sferinv",s:"M",n:"Sferificazione inversa",
+ what:"È il contrario: il <b>calcio</b> va nel prodotto e l'<b>alginato</b> nel bagno. La gomma xantana addensa il pre-mix così le gocce restano tonde.",
+ ing:[["sub","Pre-mix"],[100,"ml","Prodotto"],[1.3,"g","Calcio lattato"],["sub","Gomma xantana: 0,1 g alla volta fino alla consistenza giusta"],["sub","Bagno sodico"],[500,"ml","Acqua demineralizzata"],[2.5,"g","Alginato di sodio"]],
+ steps:["Aggiungi calcio lattato e, poco alla volta, la xantana","Pre-mix e bagno sodico: <b>2 ore in frigo</b>","Fai cadere le gocce nel bagno sodico"],
+ tip:"Inversa = <b>in</b>verti: calcio nel prodotto, alginato nel bagno. Il bagno sodico usa acqua <b>demineralizzata</b> (senza calcio)."},
+{id:"madre",s:"M",n:"Liquido madre",
+ what:"Una base pronta già addensata con alginato, da unire al prodotto in parti uguali per sferificarlo più facilmente.",
+ ing:[["sub","Ricetta del liquido madre"],[250,"ml","Acqua"],[250,"ml","Sciroppo di zucchero"],[4,"g","Alginato di sodio"],["sub","Pre-mix"],["r","1:1","Prodotto + liquido madre"]],
+ steps:["Prepara il liquido madre e lascialo <b>12 ore in frigo</b>","Uniscilo al prodotto in rapporto 1:1"]},
+{id:"soda",s:"M",n:"Soda aromatizzata",
+ what:"Un soft drink fatto in casa, gassato nel sifone con la <b>CO₂</b>.",
+ ing:[["sub","Versione agrumi"],[350,"ml","Spremuta di agrumi filtrata"],[250,"ml","Acqua filtrata"],["sub","Oppure"],[600,"ml","Acqua aromatizzata"],[70,"ml","Sciroppo di zucchero"],["n","2","Bombolette di CO₂ nel sifone"]],
+ steps:["Unisci gli ingredienti","Raffredda","Gassa con 2 bombolette di CO₂"]},
+{id:"carbonato",s:"M",n:"Cocktail carbonato",
+ what:"Un cocktail intero reso frizzante nel sifone. L'acqua serve a diluirlo come farebbe il ghiaccio.",
+ ing:[["sub","Ricetta scelta +"],[[7.5,15],"ml","Succo di lime chiarificato"],[[7.5,15],"ml","Sciroppo"],["n","2–5","Drop di soluzione salina"],[[50,60],"ml","Acqua filtrata"],["n","2","Bombolette di CO₂"]],
+ steps:["Prepara il cocktail con le aggiunte","Gassa con 2 bombolette di CO₂","Adatta le dosi alla ricetta"],
+ tip:"Il succo di lime va <b>chiarificato</b>: la polpa farebbe schiuma nel sifone."},
+{id:"agar",s:"M",n:"Gelificazione · agar agar",
+ what:"L'<b>agar agar</b> è un gelificante vegetale (dalle alghe): si scioglie a caldo e il liquido si solidifica raffreddandosi. Si ottengono <b>gelatine</b> da tagliare a cubetti.",
+ ing:[[60,"ml","Acqua e sciroppo 1:1"],[2,"g","Agar agar"],[100,"ml","Prodotto"]],
+ steps:["Sciogli l'agar agar nell'acqua e sciroppo","Unisci il prodotto","Fai raffreddare finché gelifica"]},
+{id:"colla",s:"M",n:"Gelificazione · colla di pesce",
+ what:"La <b>colla di pesce</b> (gelatina animale in fogli) dà un gel più morbido e tremolante.",
+ ing:[[200,"ml","Prodotto"],[10,"g","Colla di pesce"]],
+ steps:["Ammolla la colla di pesce, sciogliila nel prodotto","Fai raffreddare"]},
+{id:"carragenina",s:"M",n:"Gelificazione · carragenina",
+ what:"Altro gelificante dalle alghe: con poca carragenina il gel è morbido, con di più è compatto.",
+ ing:[[200,"ml","Liquido"],[[1,4],"g","Carragenina"]],
+ steps:["Sciogli la carragenina nel liquido","Fai raffreddare"]},
+{id:"caviale",s:"M",n:"Caviale (perle)",
+ what:"Piccole perle gelificate: gocce di prodotto con agar ancora caldo cadono nell'<b>olio freddo</b>, dove si solidificano subito.",
+ ing:[[1,"l","Olio di semi freddo (per sferificare)"],["sub","Risciacquo"],[500,"ml","Acqua"],[5,"g","Lecitina di soia"]],
+ steps:["Fai cadere le gocce nell'olio freddo","Raccogli le perle e sciacquale in acqua e lecitina"]},
+{id:"rapid",s:"M",n:"Rapid infusion",
+ what:"Un'infusione <b>velocissima</b>: la pressione del sifone spinge il liquido dentro il solido aromatico. Da giorni a minuti.",
+ ing:[[500,"ml","Liquido (sifone da 500 ml)"],[[15,75],"g","Prodotto solido aromatizzante"],["n","2","Bombolette di N₂O"]],
+ steps:["Metti liquido e solido nel sifone","Carica 2 bombolette di N₂O","Lascia da <b>pochi secondi a 1 ora</b>, poi sfiata e filtra"]},
+{id:"fat",s:"M",n:"Fat washing",
+ what:"\"Lavare\" un distillato con un <b>grasso</b> (burro, pancetta, olio di cocco…): il grasso cede il suo aroma, poi si congela e si toglie. Il drink resta limpido ma più morbido e saporito.",
+ ing:[[120,"g","Prodotto grasso (240 g se poco aromatico)"],[750,"ml","Alcolico"]],
+ steps:["Unisci il grasso all'alcolico","Lascia in infusione","Metti in freezer: il grasso si solidifica","Togli il grasso e filtra"]},
+{id:"chiarificazione",s:"M",n:"Chiarificazione",
+ what:"Rende <b>trasparente</b> un liquido torbido (es. succo di lime): l'agar forma un gel che intrappola le particelle, e filtrando esce un liquido limpido.",
+ ing:[[400,"ml","Prodotto"],[1,"g","Agar agar"]],
+ steps:["Sciogli l'agar nel prodotto","Lascia gelificare","Rompi il gel e filtra con la garza"],
+ use:"Il <b>succo di lime chiarificato</b> serve per il cocktail carbonato."},
+{id:"arie",s:"M",n:"Arie",
+ what:"Schiume <b>leggerissime</b>, fatte di bolle d'aria, da appoggiare sopra al drink.",
+ ing:[["sub","Con albumina"],[100,"ml","Liquido"],[1,"g","Albumina in polvere"],["sub","Con lecitina di soia"],[100,"ml","Liquido"],[3,"g","Lecitina di soia"],["sub","Con sucroestere"],[30,"ml","Liquido"],[30,"ml","Acqua"],[0.5,"g","Sucroestere"]],
+ steps:["Sciogli l'additivo nel liquido","Monta con un frullatore a immersione e preleva la schiuma in superficie"],
+ tip:"Per 100 ml: albumina <b>1 g</b>, lecitina <b>3 g</b>. Il sucroestere: 30 + 30 + 0,5."},
+{id:"spume",s:"M",n:"Spume",
+ what:"Schiume <b>dense e cremose</b> fatte con il sifone: più consistenti delle arie.",
+ ing:[["sub","Con colla di pesce (sifone da 500 ml)"],[300,"ml","Liquido scelto"],[150,"ml","Acqua"],[6,"g","Colla di pesce / gelatina in fogli"],["sub","Con panna"],[250,"ml","Panna liquida già zuccherata, fredda"],[50,"ml","Prodotto aromatizzante"]],
+ steps:["Prepara la base","Mettila nel sifone e caricalo","Spruzza sul drink"],
+ tip:"Arie = leggere, col frullatore. Spume = cremose, col sifone."}
+];
+
+const NUMS = [
+ ["167 g / 100 ml","Zucchero negli sciroppi (= 1,67 kg per litro)"],
+ ["70 / 30","Honey Mix (miele/acqua) e Bitter (aromatico/amaro)"],
+ ["1:1:1 · 2:1:1 · 4:1","Shrub arcaico, moderno, con marmellata"],
+ ["10 g / 100 ml","Soluzione salina (10%)"],
+ ["1:2 o 1:3","Spezia : sale o zucchero aromatizzato"],
+ ["20 g / 100 g","Tintura (10 g se voluminosa), fino a 3 mesi al buio"],
+ ["25 g / 500 ml","Aromatizzare un distillato"],
+ ["24 h in frigo","Oleo saccarum e Falernum"],
+ ["0,5 g / 100 ml","Alginato nella sferificazione base"],
+ ["1,3 g / 100 ml","Calcio lattato nella sferificazione inversa"],
+ ["3 g / 500 ml","Cloruro di calcio nel bagno calcico"],
+ ["2,5 g / 500 ml","Alginato nel bagno sodico (acqua demineralizzata)"],
+ ["4 g · 12 h","Alginato nel liquido madre, 12 ore in frigo"],
+ ["2 g agar","Gelatina: 60 ml acqua+sciroppo + 100 ml prodotto"],
+ ["1 g / 400 ml","Agar per la chiarificazione"],
+ ["10 g / 200 ml","Colla di pesce per gelificare"],
+ ["120 g / 750 ml","Fat washing (240 g se poco aromatico)"],
+ ["2 bombolette","CO₂ per soda e carbonato · N₂O per rapid infusion"]
+];
+
+const Q = [
+ ["Quanto zucchero serve per 100 ml di liquido in uno sciroppo aromatizzato?","167 g (cioè 1,67 kg per litro)."],
+ ["Che cos'è l'oleo saccarum e quanto resta in frigo?","Zucchero pestato con le bucce degli agrumi, che ne estrae gli oli essenziali. 24 ore in frigo, in contenitore ermetico."],
+ ["Quanto zucchero per la buccia di un lime? E di un pompelmo?","Lime 15–30 g; pompelmo 35–60 g."],
+ ["Cordial metodo antico: ingredienti?","167 g di oleo saccarum di lime sciolti in 100 ml di succo di lime, poi filtrare le bucce."],
+ ["Quali acidi usa il cordial moderno e in che dose?","7 g di acido citrico e 2,5 g di acido tartarico (su 600 ml di liquido e 250 g di zucchero)."],
+ ["Proporzioni dell'Honey Mix?","70% miele e 30% acqua calda (poi raffreddata)."],
+ ["Shrub arcaico e moderno: che differenza c'è?","Arcaico 1:1:1 (frutta, zucchero, aceto); moderno 2:1:1, cioè doppia frutta."],
+ ["Shrub con la marmellata?","4:1, cioè 200 g di marmellata e 50 g di aceto."],
+ ["Come si estrae l'aroma da una corteccia per uno sciroppo?","Si parte da acqua fredda, si porta a ebollizione e si bolle 15 minuti; poi raffreddare, filtrare, zuccherare."],
+ ["E da foglie o fiori secchi?","Acqua a bollore, si spegne il fuoco e si lascia in infusione; poi raffreddare, filtrare, zuccherare."],
+ ["Prodotto macinato (farina) per uno sciroppo?","A bagno almeno 30 minuti in rapporto 1:3 (50 g in 150 ml), filtrare con la garza, poi lo zucchero."],
+ ["Grado alcolico e tempi per macerare i fiori?","30–40%, 2–3 giorni."],
+ ["Grado alcolico e tempi per macerare agrumi e frutta fresca?","96%, 3–5 giorni."],
+ ["Come si costruisce un bitter home made?","70% infusione alcolica aromatica + 30% infusione alcolica amara."],
+ ["Dose per una tintura?","20 g di spezia secca per 100 g di alcol (10 g se molto voluminosa), al buio fino a 3 mesi."],
+ ["Quante spezie per aromatizzare 500 ml di distillato?","25 g."],
+ ["Ingredienti del Falernum?","Buccia di 5 lime, 20 g farina di mandorle, 20 chiodi di garofano, 80 g zenzero, 200 ml Rum Mix, 100–200 ml zucchero liquido."],
+ ["Soluzione salina: dose?","10 g di sale in 100 ml di acqua."],
+ ["Sferificazione base: cosa va nel prodotto e cosa nel bagno?","Alginato di sodio (0,5 g/100 ml) nel prodotto; cloruro di calcio (3 g/500 ml) nel bagno calcico."],
+ ["Sferificazione inversa: cosa va nel prodotto e cosa nel bagno?","Calcio lattato (1,3 g/100 ml) + xantana nel prodotto; alginato (2,5 g/500 ml di acqua demineralizzata) nel bagno sodico."],
+ ["Liquido madre: ricetta e riposo?","250 ml acqua, 250 ml sciroppo di zucchero, 4 g alginato; 12 ore in frigo. Si unisce al prodotto 1:1."],
+ ["Quale gas per la soda aromatizzata? E per la rapid infusion?","Soda: CO₂ (2 bombolette). Rapid infusion: N₂O (2 bombolette)."],
+ ["Quanto dura una rapid infusion?","Da pochi secondi a 1 ora."],
+ ["Fat washing: dosi?","120 g di prodotto grasso (240 g se poco aromatico) per 750 ml di alcolico."],
+ ["Chiarificazione: dosi?","1 g di agar agar per 400 ml di prodotto."],
+ ["Aria con lecitina di soia: dose?","3 g di lecitina per 100 ml di liquido."],
+ ["Differenza tra aria e spuma?","L'aria è leggerissima (frullatore, albumina/lecitina/sucroestere); la spuma è densa e cremosa (sifone, colla di pesce o panna)."],
+ ["Caviale: in cosa si fanno cadere le gocce?","In 1 litro di olio di semi freddo; poi risciacquo in 500 ml d'acqua con 5 g di lecitina."]
+];
+
+const fmt = x => { const r = Math.round(x*100)/100; return String(r).replace('.',','); };
+let M = 1;
+function qty(q,u){
+  if(Array.isArray(q)) return fmt(q[0]*M)+'–'+fmt(q[1]*M)+' '+u;
+  return fmt(q*M)+' '+u;
+}
+function card(p){
+  let rows = p.ing.map(r=>{
+    if(r[0]==="sub") return `<tr><td colspan="2" class="sub">${r[1]}</td></tr>`;
+    if(r[0]==="r"||r[0]==="n") return `<tr><td class="q">${r[1]}</td><td>${r[2]}</td></tr>`;
+    return `<tr><td class="q">${qty(r[0],r[1])}</td><td>${r[2]}</td></tr>`;
+  }).join("");
+  return `<article class="prep ${p.s}" id="${p.id}">
+   <span class="tag">${p.s==="V"?"Vintage":"Molecolare"}</span>
+   <h4>${p.n}</h4>
+   <p class="what">${p.what}</p>
+   <table>${rows}</table>
+   <ol>${p.steps.map(s=>`<li>${s}</li>`).join("")}</ol>
+   ${p.tip?`<div class="tip">🧠 ${p.tip}</div>`:""}
+   ${p.use?`<div class="use"><b>Dove si usa:</b> ${p.use}</div>`:""}
+  </article>`;
+}
+function render(){
+  document.getElementById('gV').innerHTML = P.filter(p=>p.s==="V").map(card).join("");
+  document.getElementById('gM').innerHTML = P.filter(p=>p.s==="M").map(card).join("");
+}
+render();
+document.getElementById('nums').innerHTML = NUMS.map(n=>`<div><b>${n[0]}</b>${n[1]}</div>`).join("");
+document.getElementById('quiz').innerHTML = Q.map((q,i)=>`<details><summary>${i+1}. ${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+document.querySelectorAll('.mult button').forEach(b=>b.onclick=()=>{
+  M = parseFloat(b.dataset.m);
+  document.querySelectorAll('.mult button').forEach(x=>x.classList.toggle('on',x===b));
+  render();
+  if(location.hash){const el=document.querySelector(location.hash); if(el) el.scrollIntoView();}
+});
+if(location.hash){const el=document.querySelector(location.hash); if(el) setTimeout(()=>el.scrollIntoView(),50);}
+</script>
+</body>
+</html>
