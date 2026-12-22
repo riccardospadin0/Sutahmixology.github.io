@@ -46,6 +46,14 @@ table.fam th,table.fam td{border-bottom:1px solid var(--line);padding:9px 10px;t
 table.fam th{background:var(--accent-soft)}
 table.fam td.f{font-weight:700;white-space:nowrap}
 table.fam code{background:var(--accent-soft);padding:1px 6px;border-radius:6px;font-size:13px;white-space:nowrap}
+@media (max-width:640px){
+  table.fam,table.fam tbody{display:block}
+  table.fam tr{display:block;padding:10px 12px;border-bottom:1px solid var(--line)}
+  table.fam tr:first-child{display:none}
+  table.fam td{display:block;border:0;padding:2px 0}
+  table.fam td.f,table.fam code{white-space:normal}
+  table.fam td.f{color:var(--accent);font-size:16px}
+}
 .plan{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 .plan div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
 .plan div b{display:block;color:var(--accent);margin-bottom:4px}
@@ -100,6 +108,12 @@ a.hm{text-decoration:none;margin-left:4px;font-size:13px;padding:0 6px;border-ra
 .sitebar a:hover{background:#36332e}
 .sitebar a.on{background:#d9822b;color:#fff}
 .sitebar a.home{font-weight:800;margin-right:6px}
+@media (max-width:640px){
+  .sitebar .in{flex-wrap:wrap;justify-content:space-between;gap:2px;padding:6px 8px}
+  .sitebar a{padding:7px 6px;font-size:12.5px}
+  .sitebar a.home{flex-basis:100%;margin:0;font-size:14px}
+}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media print{.sitebar{display:none}}
 </style>
 </head>

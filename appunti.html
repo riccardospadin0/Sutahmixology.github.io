@@ -70,6 +70,21 @@ table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0;background
 th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 th{background:var(--accent-soft)}
 .tbl{overflow-x:auto}
+@media (max-width:640px){
+  table.rack{font-size:11px;table-layout:fixed}
+  table.rack th,table.rack td{padding:5px 3px}
+  table.ident,table.ident tbody{display:block}
+  table.ident tr{display:block;border:1px solid var(--line);padding:8px 12px}
+  table.ident tr+tr{border-top:0}
+  table.ident tr:first-child,table.ident td:empty{display:none}
+  table.ident td{display:block;border:0;padding:2px 0}
+  table.ident td:first-child{font-size:16px;color:var(--accent)}
+  table.ident td:nth-child(n+2)::before{color:var(--muted)}
+  table.ident td:nth-child(2)::before{content:"Materia prima: "}
+  table.ident td:nth-child(3)::before{content:"Origine: "}
+  table.ident td:nth-child(4)::before{content:"Alambicco: "}
+  table.ident td:nth-child(5)::before{content:"Da ricordare: "}
+}
 .two{display:grid;gap:12px;grid-template-columns:1fr 1fr}
 @media (max-width:640px){.two{grid-template-columns:1fr}}
 .box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
@@ -132,6 +147,12 @@ table.tech td:first-child{white-space:nowrap}
 .sitebar a:hover{background:#36332e}
 .sitebar a.on{background:#d9822b;color:#fff}
 .sitebar a.home{font-weight:800;margin-right:6px}
+@media (max-width:640px){
+  .sitebar .in{flex-wrap:wrap;justify-content:space-between;gap:2px;padding:6px 8px}
+  .sitebar a{padding:7px 6px;font-size:12.5px}
+  .sitebar a.home{flex-basis:100%;margin:0;font-size:14px}
+}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media print{.sitebar{display:none}}
 </style>
 </head>
@@ -266,7 +287,7 @@ table.tech td:first-child{white-space:nowrap}
 <p class="rule">"Lo usi spesso? Tienilo a portata di mano!"</p>
 
 <h4>Speed-rack: le due disposizioni usate in classe</h4>
-<div class="tbl"><table>
+<div class="tbl"><table class="rack">
 <tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
 <tr><th>Tipo A</th><td>Tequila</td><td>Triple Sec</td><td>Gin</td><td>Rum Añejo</td><td>Rum Bianco</td><td>Vodka</td></tr>
 <tr><th>Tipo B</th><td>Tequila</td><td>Triple Sec</td><td>Gin</td><td>Rum Bianco</td><td>Vodka</td><td><b>Sweet &amp; Sour</b></td></tr>
@@ -764,7 +785,7 @@ table.tech td:first-child{white-space:nowrap}
 
 <h3 id="ident">Le carte d'identità dei distillati</h3>
 <p style="color:var(--muted);font-size:14px">Una tabella riassuntiva da rileggere prima del corso:</p>
-<div class="tbl"><table>
+<div class="tbl"><table class="ident">
 <tr><th>Distillato</th><th>Materia prima</th><th>Origine</th><th>Alambicco</th><th>Da ricordare</th></tr>
 <tr><td><b>Vodka</b></td><td>Cereali (soprattutto <b>segale</b>) o <b>patate</b></td><td>Polonia (contesa con la Russia)</td><td>Continuo, <b>almeno 3</b> distillazioni</td><td>Filtrata col <b>carbone attivo</b></td></tr>
 <tr><td><b>Rum</b></td><td><b>Melassa</b> (dalla canna da zucchero)</td><td>Caraibi</td><td>Continuo o discontinuo</td><td>Botti ex bourbon</td></tr>

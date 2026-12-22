@@ -91,6 +91,12 @@ table.br td,table.br th{padding:7px 8px;border-bottom:1px solid var(--line);text
 .sitebar a:hover{background:#36332e}
 .sitebar a.on{background:#d9822b;color:#fff}
 .sitebar a.home{font-weight:800;margin-right:6px}
+@media (max-width:640px){
+  .sitebar .in{flex-wrap:wrap;justify-content:space-between;gap:2px;padding:6px 8px}
+  .sitebar a{padding:7px 6px;font-size:12.5px}
+  .sitebar a.home{flex-basis:100%;margin:0;font-size:14px}
+}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media print{.sitebar{display:none}}
 </style>
 </head>
